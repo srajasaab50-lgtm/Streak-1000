@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>1000 Din Streak</title>
+<meta name="claude:search" content="A 1000-day streak tracker. Shows a grid of day boxes numbered 1 to 1000 that you tap to check off. Shows days done, longest streak and percent progress, and remembers your ticks on this device. Similar to a habit tracker or 1000 days challenge chart.">
+<meta name="theme-color" content="#0f8a5f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Streak 1000">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAC1UlEQVR42u3dwVHDMBCGUYcGQoehCZoITVAiJXDlQAKTWNa/2vcVwCH7RpYyjjidr5dN+q0XH4HgEByCQ3AIDsEhOASH4BAcEhyCQ3AIDsEhOASH4BAcgkOCQ3AIDsEhOASH4BAcgkNwSHAIDsEhOASH4BAcgkNwCA7BIcEhOASH4BAcgkNwCA7BoWF9vX/CoZsyMn3AkbJmBPqAI+hpkuYDjjgxOUTgSNyEhviAI/R4kuADjtyD63QfcITKSPABR66M6T5O5+vF2GJl/Oz1483KQUbKEgJHO2RwrDnRg58scJABBxlwtN0fwNFUxpRlAw4y4CjbRBlw2ITCQQYcZMBBBhxdjyc5weHgCgcZcNQtTQYcNqFwkAEHGXA4uMLheAIHGXComAw4bEJr4oja9zWUkYsj6qasnjJCcUTdlNVWRiKOqJuy+nylUQDHrWFMGVK3g2s0jqhrssgIwlHlmqw+MlJwpF2T1XkTmoUj7ZosMlJwpF2TRUYKjmcmMcIHGSk4np/Evj6af6URhGOvSaT9nZWWjWk4dvz40lagZWTMfKxE+SAjbkOa4MMmNPcoO9cHGdE4JvogowCOKT4cXMvgONiH40kxHIf5IKMkjnLn27VlbIGvCQ71YRNaG8c4H2SsgGOEDzIeKPrfeAUeOPvI2MJ/DtlqEnDU9tENa4EfUoeMpOEyVuNX9tMH0/MBV+YKhonjabv1qXQ/x5Qhdd4UF7u85eBRNT8u1bvZx/kWjvk+KKx6J9joyZGxlb4wbtz8yCiPY9AUyVgEx+6zJGMpHDtOlIwFcewyVzKWxWG6cIzyAdb6OB4bMxldcJCxY9HvkD7cf14+xaLpyvHn4Mnou3LcWUKwgEMeK4JDcAgOwSE4BIfgkOAQHIJDcAgOwSE4BIfgEBwSHIJDcAgOwSE4BIfgEByCQ3BIcAgOwSE4BIfgEByCQ3AIDgkOwSE4BIfgUEjfJlM3eVcF0TQAAAAASUVORK5CYII=">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAC1UlEQVR42u3dwVHDMBCGUYcGQoehCZoITVAiJXDlQAKTWNa/2vcVwCH7RpYyjjidr5dN+q0XH4HgEByCQ3AIDsEhOASH4BAcEhyCQ3AIDsEhOASH4BAcgkOCQ3AIDsEhOASH4BAcgkNwSHAIDsEhOASH4BAcgkNwCA7BIcEhOASH4BAcgkNwCA7BoWF9vX/CoZsyMn3AkbJmBPqAI+hpkuYDjjgxOUTgSNyEhviAI/R4kuADjtyD63QfcITKSPABR66M6T5O5+vF2GJl/Oz1483KQUbKEgJHO2RwrDnRg58scJABBxlwtN0fwNFUxpRlAw4y4CjbRBlw2ITCQQYcZMBBBhxdjyc5weHgCgcZcNQtTQYcNqFwkAEHGXA4uMLheAIHGXComAw4bEJr4oja9zWUkYsj6qasnjJCcUTdlNVWRiKOqJuy+nylUQDHrWFMGVK3g2s0jqhrssgIwlHlmqw+MlJwpF2T1XkTmoUj7ZosMlJwpF2TRUYKjmcmMcIHGSk4np/Evj6af6URhGOvSaT9nZWWjWk4dvz40lagZWTMfKxE+SAjbkOa4MMmNPcoO9cHGdE4JvogowCOKT4cXMvgONiH40kxHIf5IKMkjnLn27VlbIGvCQ71YRNaG8c4H2SsgGOEDzIeKPrfeAUeOPvI2MJ/DtlqEnDU9tENa4EfUoeMpOEyVuNX9tMH0/MBV+YKhonjabv1qXQ/x5Qhdd4UF7u85eBRNT8u1bvZx/kWjvk+KKx6J9joyZGxlb4wbtz8yCiPY9AUyVgEx+6zJGMpHDtOlIwFcewyVzKWxWG6cIzyAdb6OB4bMxldcJCxY9HvkD7cf14+xaLpyvHn4Mnou3LcWUKwgEMeK4JDcAgOwSE4BIfgkOAQHIJDcAgOwSE4BIfgEBwSHIJDcAgOwSE4BIfgEByCQ3BIcAgOwSE4BIfgEByCQ3AIDgkOwSE4BIfgUEjfJlM3eVcF0TQAAAAASUVORK5CYII=">
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIjEwMDAgRGluIFN0cmVhayIsICJzaG9ydF9uYW1lIjogIlN0cmVhayAxMDAwIiwgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsICJiYWNrZ3JvdW5kX2NvbG9yIjogIiMwZjhhNWYiLCAidGhlbWVfY29sb3IiOiAiIzBmOGE1ZiIsICJzdGFydF91cmwiOiAiLiIsICJpY29ucyI6IFt7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQWdBQUFBSUFDQUlBQUFCN0drT3RBQUFKSjBsRVFWUjQydTNjZ1pHaVFBQkZRVEVCekJDVElBbE1naEFOd1JTMEZBcDgzUms0SHY4TmUxczdqTXQwQWFEbjZnZ0FCQUFBQVFCQUFBQVFBQUFFQUFBQkFFQUFBQkFBQUFRQUFBRUFRQUFBRUFBQUJBQUFBUUJBQUFBUUFBQUVBQUFCQUVBQUFCQUFBQVFBQUFFQVFBQUFCQUFBQVFCQUFBQVFBQUFFQUFBQkFFQUFBQkFBQUFRQUFBRUFRQUFBRUFBQUJBQUFBUUJBQUFBUUFBQUVBQUFCQUVBQUFCQUFBQVFBQUFFQVFBQUFCQUFBQVFCQUFBQVFBQUFFQUFBQkFFQUFBQkFBQUFRQUFBRUFRQUFBRUFBQUJBQUFBUUJBQUFBUUFBQUVBQUFCQUVBQUFCQUFBQVFBQUFFQVFBQUFFQUFBQVFCQUFBQVFBQUFFQUFBQkFFQUFBQkFBQUFRQUFBRUFRQUFBRUFBQUJBQUFBUUJBQUFBUUFBQUVBQUFCQUVBQUFCQUFBQVFBQUFFQVFBQUFFQUFBQVFCQUFBQVFBQUFFQUFBQkFFQUFBQkFBQUFRQUFBRUFRQUFBRUFBQUJBQUFBUUJBQUFBUUFBQUVBQUFCQUVBQUFCQUFBQVFBQUFFQVFBQUFFQUFBQkFCQUFBQVFBQUFFQUFBQkFFQUFBQkFBQUFRQUFBRUFRQUFBRUFBQUJBQUFBUUJBQUFBUUFBQUVBQUFCQUVBQUFCQUFBQVFBQUFFQVFBQUFFQUFBQkFCQUFBQVFBQUFFQUFBQkFIakhjMTRkZ2dBQTBmWFhBQUVBdW5kL0RSQUFvTGorR2lBQWdDcXNNaUFBUU92NjcxVkFBSUQ2K211QUFBRGQ5ZGNBQVFDNjY2OEJBZ0IwMTE4REJBRG9ycjhHSE5Bd0xwTlRBSFplOE52ajdqQzlBUUJDZ2dBQXBkWFdBQUVBdW5kMkRSQUFvTGorR2lBQVFIZjlOVUFBZ083NmE0QUFBTjMxMXdBQkFQVEdYNUFXQUNCMi9mY3FJQUJBZmYwMVFBQ0E3dnByZ0FBQTllWFZBQUVBdXB1ckFRSUFkTmRXQTdianowRUQ1OWhaZjBIYUd3QWdVUWdBRU50V0RSQUFvTHVxR2lBQVFIZFBOVUFBZ082U2FvQUFBTjBOMVlEditUVlFzUDduNXRkRHZRRUFZb1lBQUxIRjFBQUJBTHBicVFFQ0FFUlgwdjhFQ0FCZy9SRUF3UG9qQUdEOUhRSUNBTmJmOVI4QkFLeS9BQUN1LzlaZkFBRHJiLzBGQUxEKzFsOEFBT3R2L1FVQXNQN1dYd0FBNjQ4QUFMaitDd0RnK20vOUJRQ3cvdFpmQUFEcmIvMEZBTEQrMWw4QUFPdHYvUVVBc1A0SUFHRDlYZjhGQUVpeS9nSUFGSy8vMWw4QUFPdVBBQURXSHdFQTYyLzlFUUN3L3RZZkFRRHJEd0lBdVA0akFPRDZiLzBSQUxEKzFoOEJBT3R2L1JFQXNQN1dYd0FBNjIvOUJRQ3cvZ2dBWVAxZC93VUF3UG9MQU9ENmIvMEZBTEQrMWw4QUFPdHYvUVVBc1A3V1h3QUE2Mi85QlFEb3JUOENBRVM1L2dzQVVMeitXMzhCQUt3L0FnQllmd1FBckwvMVJ3REErbHQvQkFDc1B3Z0FXSC9YZndRQXNQNElBTGorVzM4RUFLeS85VWNBd1BwYmZ3UUFyTC8xUndEQStsdC9CQUNzUHdnQTRQcVBBSURydi9VWEFNRDZXMzhCQUt5LzlSY0F3UHBiZndFQXJMLzFGd0NndC80SUFCQmRmOWQvQWNEb1VHVDlCWUNEcnI4R0tMSDFSd0M2aTZNQjF0LzZJd0RkeGRFQTYyLzlFWUR1NG1pQTliZitDRUIzY1RUQStsdC9CS0M3T0JwZy9VRUF1b3RqbTNEOVJ3QzY5MDBOY1AyMy9naEFkMjQwd1BwYmZ3U2dPemNhWVAydFB3TFFuUnNOc1A3V0h3SG96bzBHT0Vicmp3QjA1MFlESENBSVFIZHVUSmlqYy8xSEFMcHpvd0ZZZndTZ2U5blVBQ2RtL1JHQTd0Wm9nTE95L2doQWQyczB3UHI3ZmhHQTd0Wm9nUFVIQWVodWpRWllmeENBN3Rab2dETkJBT2h1amIzcmNQMUhBS3kvQmhTUHd2b2pBSVpHQTZ3L0NJQ2gwUURyandBNEFrTVRiNEQxUndBd05NVUdXSDhFQUVOVGJJRC8vRUFBTURURldmUjNua0VBREkycnNmVkhBTENrbVFiNDBUOElnSlVwcnFUMUJ3R3dNc1d0dFA0Z0FGYkdaN0grQ0FCV3h0dU05VWNBc0RMLytybjhYaE1JZ0pYeDZWei9RUURzWStZeit1RVBDSUNKS1g1UzZ3OEM0RkVzVHFyMUJ3SHdRQmFIMWZxREFIZ3NpL05xL1VFQVBKekZrZlVMU3lBQUdsQ2NXbi9uR1FUQVUycHcvYnNDQWZDc1pocmdSLzhnQUo3WTR2SmFmeEFBejIxeGY2MC9DSUNudDlnQTZ3OEM0Qmt1TnNENmd3QjRrb3NOOER0SUlBQWFVSDhQOEE4R0JNQWpIV3FBSC82QUFIaXdpdzJ3L2lBQUh1OWlBNncvQ0lDSHZOZ0E2dzhDNEZFdk5zRDZnd0I0NElzTjhNdEZJQUFhVUd5QXYvTU1BdURKcjc4SCtEY0FBdUQ1RHpYQWovNUJBRFNnMkFEckR3S2dBY1VHV0g4UUFBMG9Oc0Q2Z3dCb1FMRUIxaDhFUUFPS0RmRDdRaUFBR2xCL0QvRGxnZ0JvUUtnQmZ2Z0RBcUFCeFFaWWY5akhNQzZUVXpqWDdSanJEOTRBREFlK1JCQUE4NEd2RHdUQWlBQUlnQWJnV3dNQnNDYjR2a0FBYkFxK0tSQUF5NEx2Q0FIQXZ1RGJRUUN3TXZoZUVBQnNEYjRSQkFDTEF3Z0FHb0F2QWdIQTlPQXJRQUF3UUE0ZkJBQXo1TmhCQURCR0Rod0VBSlBrcUVFQU1FeUFBS0FCVGhnRUFBdmxiRUVBc0ZOT0ZRUUFhK1U4UVFDd1dVNFNCQURMNVF4QkFMQmZUZzhFQUNzR0NBQWE0TkJBQURCbmpnc0VBS1Btb0VBQU1HMk9DQUhBd09Gd0VBRE1ISTRGQWNEWUFRS0FCamdORUFDc25uTUFBY0QyT1FFUUFDeWd6dzRDZ0IzMHFVRUFzSVkrTHdnQU50RW5CUUhBTWdJQ2dBYjRnQ0FBbUVnZkRRUUFRK2xEZ1FCZ0xuMGNFQUNNcGc4Q0FvRHB0UDRnQUJoUVFBRFFBUFVDQWNDU1duOFFBT3lwOVFjQm9MdXExaDhFZ09LMlduOFFBSW9MYS8xQkFDanVyUFVIQWNEYUFnSkFwZ0dDQkFKQWNYYXRQd2dBeGZHMS9pQUFGQ2ZZK29NQVVHeUE5WWVQRE9NeU9RVzI4NXhYNncvZUFQQXFZUDNCR3dCZUJVdy9lQVBBcTREMUIyOEFlQlV3L1NBQUtJSGRCd0ZBQ2V3K0NBQUFQK00vZ1FFRUFBQUJBRUFBQUJBQUFBUUFBQUVBUUFBQUVBQUFCQUFBQVFCQUFBQVFBQUFFQUFBQkFFQUFBQkFBQUFRQUFBRUFRQUFBRUFBQUJBQUFBUUJBQUFBRUFBQUJBRUFBQUJBQUFBUUFBQUVBUUFBQUVBQUFCQUFBQVFCQUFBQVFBQUFFQUFBQkFFQUFBQkFBQUFRQUFBRUFRQUFBRUFBQUJBQUFBUUJBQUFBRXdCRUFDQUFBQWdDQUFBQWdBQUFJQUFBQ0FJQUFBQ0FBQUFnQUFBSUFnQUFBSUFBQUNBQUFBZ0NBQUFBZ0FBQUlBQUFDQUlBQUFDQUFBQWdBQUFJQWdBQUFDQUFBQWdDQUFBQWdBQUFJQUFBQ0FJQUFBQ0FBQUFnQUFBSUFnQUFBSUFBQUNBQUFBZ0NBQUFBZ0FBQUlBQUFDQUlBQUFDQUFBQWdBQUFJQWdBQUFDQUFBQWdDQUFBQWdBQUFJQUFBQ0FJQUFBQ0FBQUFnQUFBSUFnQUFBSUFBQUNBQUFBZ0NBQUFBZ0FBQUlBQUFDQUlBQUFDQUFBQWdBQUFJQWdBQUFJQUFBQWdDQUFBQWdBQUFJQUFBQ0FJQUFBQ0FBQUp6S0N3U1ZkMGhFZDZLUUFBQUFBRWxGVGtTdVFtQ0MiLCAic2l6ZXMiOiAiNTEyeDUxMiIsICJ0eXBlIjogImltYWdlL3BuZyIsICJwdXJwb3NlIjogImFueSJ9XX0=">
+<style>
+:root{
+  --bg:#f3f6f4;--surface:#ffffff;--ink:#14231d;--muted:#5c6b64;--line:#d4ded9;
+  --done:#0f8a5f;--done-ink:#ffffff;--accent:#e0a100;--bar:#dfe8e3;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1a16;--surface:#16251f;--ink:#e8f1ec;--muted:#93a69c;--line:#2a3d35;
+    --done:#2fc48d;--done-ink:#07140e;--accent:#f2b929;--bar:#22352d;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f1a16;--surface:#16251f;--ink:#e8f1ec;--muted:#93a69c;--line:#2a3d35;
+  --done:#2fc48d;--done-ink:#07140e;--accent:#f2b929;--bar:#22352d;
+  color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hind","Noto Sans Devanagari",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}
+main{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:1.6rem;margin:0 0 4px;letter-spacing:-.01em}
+.sub{margin:0 0 18px;color:var(--muted);font-size:.95rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.stat b{display:block;font-size:1.5rem;line-height:1.2;font-variant-numeric:tabular-nums}
+.stat span{font-size:.8rem;color:var(--muted)}
+.stat.hot b{color:var(--accent)}
+.bar{height:10px;border-radius:99px;background:var(--bar);overflow:hidden;margin-bottom:16px}
+.bar i{display:block;height:100%;width:0;background:var(--done);transition:width .3s}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+button.act{font:inherit;font-weight:600;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+button.act.main{background:var(--done);border-color:var(--done);color:var(--done-ink)}
+button.act.danger{color:#c0392b}
+button.act:focus-visible,.d:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.confirm{display:none;align-items:center;gap:8px;flex-wrap:wrap;width:100%;padding:10px 12px;border:1px solid #c0392b;border-radius:10px;background:var(--surface)}
+.confirm.show{display:flex}
+h2{font-size:1rem;margin:22px 0 8px;display:flex;justify-content:space-between;align-items:baseline}
+h2 small{font-weight:400;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:6px}
+.d{font:inherit;font-size:.9rem;font-variant-numeric:tabular-nums;height:44px;border-radius:9px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;padding:0}
+.d[aria-pressed="true"]{background:var(--done);border-color:var(--done);color:var(--done-ink);font-weight:700}
+.d[aria-pressed="true"]::after{content:" ✓";font-size:.7rem}
+.note{margin-top:26px;color:var(--muted);font-size:.85rem}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <h1>1000 Din Streak</h1>
+  <p class="sub">Jis din kaam ho jaye, uska number tap karke check karein.</p>
+
+  <div class="stats">
+    <div class="stat"><b id="sDone">0</b><span>Din poore</span></div>
+    <div class="stat hot"><b id="sBest">0</b><span>Sabse lambi streak</span></div>
+    <div class="stat"><b id="sPct">0%</b><span>Progress</span></div>
+  </div>
+  <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="1000" aria-valuenow="0" id="bar"><i id="fill"></i></div>
+
+  <div class="actions">
+    <button class="act main" id="next">Agla din check karein</button>
+    <button class="act" id="undo">Aakhri check hatayein</button>
+    <button class="act danger" id="reset">Sab reset karein</button>
+    <div class="confirm" id="confirm">
+      <span>Saare 1000 din ke check hat jayenge. Pakka?</span>
+      <button class="act danger" id="yes">Haan, reset karein</button>
+      <button class="act" id="no">Nahi</button>
+    </div>
+  </div>
+
+  <div id="sections"></div>
+  <p class="note">Aapke checks sirf is device mein save hote hain. Phone par menu se "Add to Home Screen" chunein.</p>
+</main>
+
+<script>
+(function(){
+  var N=1000, KEY="streak1000:v1";
+  var days=new Array(N).fill(0);
+  try{
+    var raw=localStorage.getItem(KEY);
+    if(raw&&raw.length===N){for(var i=0;i<N;i++)days[i]=raw[i]==="1"?1:0;}
+  }catch(e){}
+
+  function save(){
+    try{localStorage.setItem(KEY,days.join(""));}catch(e){}
+  }
+
+  var root=document.getElementById("sections"), btns=[];
+  for(var s=0;s<N;s+=100){
+    var h=document.createElement("h2");
+    h.innerHTML="Din "+(s+1)+" se "+(s+100)+" <small id='sec"+(s/100)+"'></small>";
+    var g=document.createElement("div");g.className="grid";
+    for(var d=s;d<s+100;d++){
+      var b=document.createElement("button");
+      b.className="d";b.type="button";b.textContent=d+1;
+      b.dataset.i=d;b.setAttribute("aria-label","Din "+(d+1));
+      g.appendChild(b);btns[d]=b;
+    }
+    root.appendChild(h);root.appendChild(g);
+  }
+
+  function render(){
+    var done=0,best=0,run=0,secs=new Array(10).fill(0);
+    for(var i=0;i<N;i++){
+      btns[i].setAttribute("aria-pressed",days[i]?"true":"false");
+      if(days[i]){done++;run++;secs[Math.floor(i/100)]++;if(run>best)best=run;}else run=0;
+    }
+    for(var k=0;k<10;k++)document.getElementById("sec"+k).textContent=secs[k]+"/100";
+    var pct=Math.round(done/N*1000)/10;
+    document.getElementById("sDone").textContent=done;
+    document.getElementById("sBest").textContent=best;
+    document.getElementById("sPct").textContent=pct+"%";
+    document.getElementById("fill").style.width=pct+"%";
+    document.getElementById("bar").setAttribute("aria-valuenow",done);
+  }
+
+  root.addEventListener("click",function(e){
+    var t=e.target.closest(".d");if(!t)return;
+    var i=+t.dataset.i;days[i]=days[i]?0:1;save();render();
+  });
+
+  document.getElementById("next").addEventListener("click",function(){
+    var i=days.indexOf(0);
+    if(i<0)return;
+    days[i]=1;save();render();
+    btns[i].scrollIntoView({block:"center",behavior:"smooth"});
+  });
+
+  document.getElementById("undo").addEventListener("click",function(){
+    var i=days.lastIndexOf(1);
+    if(i<0)return;
+    days[i]=0;save();render();
+  });
+
+  var box=document.getElementById("confirm");
+  document.getElementById("reset").addEventListener("click",function(){box.classList.add("show");});
+  document.getElementById("no").addEventListener("click",function(){box.classList.remove("show");});
+  document.getElementById("yes").addEventListener("click",function(){
+    days.fill(0);save();render();box.classList.remove("show");
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
