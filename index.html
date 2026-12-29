@@ -3,36 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>1000 Din Streak</title>
-<meta name="claude:search" content="A 1000-day streak tracker. Shows a grid of day boxes numbered 1 to 1000 that you tap to check off. Shows days done, longest streak and percent progress, and remembers your ticks on this device. Similar to a habit tracker or 1000 days challenge chart.">
-<meta name="theme-color" content="#0f8a5f">
+<title>Life Tracking</title>
+<meta name="claude:search" content="A life tracking app with a 1000-day streak tracker, daily five-prayer namaz Quran reading social media detox and gym plus running no junk food and Allah or nafs daily self-check and Stay Hard self-discipline calendars, an excuses tracker, a calorie counter with a free food list, Open Food Facts search, photo estimates and Goggins motivation lines. Shows a grid of day boxes numbered 1 to 1000 that you tap to check off. Shows days done, longest streak and percent progress, and remembers your ticks on this device. Similar to a habit tracker or 1000 days challenge chart.">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Streak 1000">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAC1UlEQVR42u3dwVHDMBCGUYcGQoehCZoITVAiJXDlQAKTWNa/2vcVwCH7RpYyjjidr5dN+q0XH4HgEByCQ3AIDsEhOASH4BAcEhyCQ3AIDsEhOASH4BAcgkOCQ3AIDsEhOASH4BAcgkNwSHAIDsEhOASH4BAcgkNwCA7BIcEhOASH4BAcgkNwCA7BoWF9vX/CoZsyMn3AkbJmBPqAI+hpkuYDjjgxOUTgSNyEhviAI/R4kuADjtyD63QfcITKSPABR66M6T5O5+vF2GJl/Oz1483KQUbKEgJHO2RwrDnRg58scJABBxlwtN0fwNFUxpRlAw4y4CjbRBlw2ITCQQYcZMBBBhxdjyc5weHgCgcZcNQtTQYcNqFwkAEHGXA4uMLheAIHGXComAw4bEJr4oja9zWUkYsj6qasnjJCcUTdlNVWRiKOqJuy+nylUQDHrWFMGVK3g2s0jqhrssgIwlHlmqw+MlJwpF2T1XkTmoUj7ZosMlJwpF2TRUYKjmcmMcIHGSk4np/Evj6af6URhGOvSaT9nZWWjWk4dvz40lagZWTMfKxE+SAjbkOa4MMmNPcoO9cHGdE4JvogowCOKT4cXMvgONiH40kxHIf5IKMkjnLn27VlbIGvCQ71YRNaG8c4H2SsgGOEDzIeKPrfeAUeOPvI2MJ/DtlqEnDU9tENa4EfUoeMpOEyVuNX9tMH0/MBV+YKhonjabv1qXQ/x5Qhdd4UF7u85eBRNT8u1bvZx/kWjvk+KKx6J9joyZGxlb4wbtz8yCiPY9AUyVgEx+6zJGMpHDtOlIwFcewyVzKWxWG6cIzyAdb6OB4bMxldcJCxY9HvkD7cf14+xaLpyvHn4Mnou3LcWUKwgEMeK4JDcAgOwSE4BIfgkOAQHIJDcAgOwSE4BIfgEBwSHIJDcAgOwSE4BIfgEByCQ3BIcAgOwSE4BIfgEByCQ3AIDgkOwSE4BIfgUEjfJlM3eVcF0TQAAAAASUVORK5CYII=">
-<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAC1UlEQVR42u3dwVHDMBCGUYcGQoehCZoITVAiJXDlQAKTWNa/2vcVwCH7RpYyjjidr5dN+q0XH4HgEByCQ3AIDsEhOASH4BAcEhyCQ3AIDsEhOASH4BAcgkOCQ3AIDsEhOASH4BAcgkNwSHAIDsEhOASH4BAcgkNwCA7BIcEhOASH4BAcgkNwCA7BoWF9vX/CoZsyMn3AkbJmBPqAI+hpkuYDjjgxOUTgSNyEhviAI/R4kuADjtyD63QfcITKSPABR66M6T5O5+vF2GJl/Oz1483KQUbKEgJHO2RwrDnRg58scJABBxlwtN0fwNFUxpRlAw4y4CjbRBlw2ITCQQYcZMBBBhxdjyc5weHgCgcZcNQtTQYcNqFwkAEHGXA4uMLheAIHGXComAw4bEJr4oja9zWUkYsj6qasnjJCcUTdlNVWRiKOqJuy+nylUQDHrWFMGVK3g2s0jqhrssgIwlHlmqw+MlJwpF2T1XkTmoUj7ZosMlJwpF2TRUYKjmcmMcIHGSk4np/Evj6af6URhGOvSaT9nZWWjWk4dvz40lagZWTMfKxE+SAjbkOa4MMmNPcoO9cHGdE4JvogowCOKT4cXMvgONiH40kxHIf5IKMkjnLn27VlbIGvCQ71YRNaG8c4H2SsgGOEDzIeKPrfeAUeOPvI2MJ/DtlqEnDU9tENa4EfUoeMpOEyVuNX9tMH0/MBV+YKhonjabv1qXQ/x5Qhdd4UF7u85eBRNT8u1bvZx/kWjvk+KKx6J9joyZGxlb4wbtz8yCiPY9AUyVgEx+6zJGMpHDtOlIwFcewyVzKWxWG6cIzyAdb6OB4bMxldcJCxY9HvkD7cf14+xaLpyvHn4Mnou3LcWUKwgEMeK4JDcAgOwSE4BIfgkOAQHIJDcAgOwSE4BIfgEBwSHIJDcAgOwSE4BIfgEByCQ3BIcAgOwSE4BIfgEByCQ3AIDgkOwSE4BIfgUEjfJlM3eVcF0TQAAAAASUVORK5CYII=">
-<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIjEwMDAgRGluIFN0cmVhayIsICJzaG9ydF9uYW1lIjogIlN0cmVhayAxMDAwIiwgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsICJiYWNrZ3JvdW5kX2NvbG9yIjogIiMwZjhhNWYiLCAidGhlbWVfY29sb3IiOiAiIzBmOGE1ZiIsICJzdGFydF91cmwiOiAiLiIsICJpY29ucyI6IFt7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQWdBQUFBSUFDQUlBQUFCN0drT3RBQUFKSjBsRVFWUjQydTNjZ1pHaVFBQkZRVEVCekJDVElBbE1naEFOd1JTMEZBcDgzUms0SHY4TmUxczdqTXQwQWFEbjZnZ0FCQUFBQVFCQUFBQVFBQUFFQUFBQkFFQUFBQkFBQUFRQUFBRUFRQUFBRUFBQUJBQUFBUUJBQUFBUUFBQUVBQUFCQUVBQUFCQUFBQVFBQUFFQVFBQUFCQUFBQVFCQUFBQVFBQUFFQUFBQkFFQUFBQkFBQUFRQUFBRUFRQUFBRUFBQUJBQUFBUUJBQUFBUUFBQUVBQUFCQUVBQUFCQUFBQVFBQUFFQVFBQUFCQUFBQVFCQUFBQVFBQUFFQUFBQkFFQUFBQkFBQUFRQUFBRUFRQUFBRUFBQUJBQUFBUUJBQUFBUUFBQUVBQUFCQUVBQUFCQUFBQVFBQUFFQVFBQUFFQUFBQVFCQUFBQVFBQUFFQUFBQkFFQUFBQkFBQUFRQUFBRUFRQUFBRUFBQUJBQUFBUUJBQUFBUUFBQUVBQUFCQUVBQUFCQUFBQVFBQUFFQVFBQUFFQUFBQVFCQUFBQVFBQUFFQUFBQkFFQUFBQkFBQUFRQUFBRUFRQUFBRUFBQUJBQUFBUUJBQUFBUUFBQUVBQUFCQUVBQUFCQUFBQVFBQUFFQVFBQUFFQUFBQkFCQUFBQVFBQUFFQUFBQkFFQUFBQkFBQUFRQUFBRUFRQUFBRUFBQUJBQUFBUUJBQUFBUUFBQUVBQUFCQUVBQUFCQUFBQVFBQUFFQVFBQUFFQUFBQkFCQUFBQVFBQUFFQUFBQkFIakhjMTRkZ2dBQTBmWFhBQUVBdW5kL0RSQUFvTGorR2lBQWdDcXNNaUFBUU92NjcxVkFBSUQ2K211QUFBRGQ5ZGNBQVFDNjY2OEJBZ0IwMTE4REJBRG9ycjhHSE5Bd0xwTlRBSFplOE52ajdqQzlBUUJDZ2dBQXBkWFdBQUVBdW5kMkRSQUFvTGorR2lBQVFIZjlOVUFBZ083NmE0QUFBTjMxMXdBQkFQVEdYNUFXQUNCMi9mY3FJQUJBZmYwMVFBQ0E3dnByZ0FBQTllWFZBQUVBdXB1ckFRSUFkTmRXQTdianowRUQ1OWhaZjBIYUd3QWdVUWdBRU50V0RSQUFvTHVxR2lBQVFIZFBOVUFBZ082U2FvQUFBTjBOMVlEditUVlFzUDduNXRkRHZRRUFZb1lBQUxIRjFBQUJBTHBicVFFQ0FFUlgwdjhFQ0FCZy9SRUF3UG9qQUdEOUhRSUNBTmJmOVI4QkFLeS9BQUN1LzlaZkFBRHJiLzBGQUxEKzFsOEFBT3R2L1FVQXNQN1dYd0FBNjQ4QUFMaitDd0RnK20vOUJRQ3cvdFpmQUFEcmIvMEZBTEQrMWw4QUFPdHYvUVVBc1A0SUFHRDlYZjhGQUVpeS9nSUFGSy8vMWw4QUFPdVBBQURXSHdFQTYyLzlFUUN3L3RZZkFRRHJEd0lBdVA0akFPRDZiLzBSQUxEKzFoOEJBT3R2L1JFQXNQN1dYd0FBNjIvOUJRQ3cvZ2dBWVAxZC93VUF3UG9MQU9ENmIvMEZBTEQrMWw4QUFPdHYvUVVBc1A3V1h3QUE2Mi85QlFEb3JUOENBRVM1L2dzQVVMeitXMzhCQUt3L0FnQllmd1FBckwvMVJ3REErbHQvQkFDc1B3Z0FXSC9YZndRQXNQNElBTGorVzM4RUFLeS85VWNBd1BwYmZ3UUFyTC8xUndEQStsdC9CQUNzUHdnQTRQcVBBSURydi9VWEFNRDZXMzhCQUt5LzlSY0F3UHBiZndFQXJMLzFGd0NndC80SUFCQmRmOWQvQWNEb1VHVDlCWUNEcnI4R0tMSDFSd0M2aTZNQjF0LzZJd0RkeGRFQTYyLzlFWUR1NG1pQTliZitDRUIzY1RUQStsdC9CS0M3T0JwZy9VRUF1b3RqbTNEOVJ3QzY5MDBOY1AyMy9naEFkMjQwd1BwYmZ3U2dPemNhWVAydFB3TFFuUnNOc1A3V0h3SG96bzBHT0Vicmp3QjA1MFlESENBSVFIZHVUSmlqYy8xSEFMcHpvd0ZZZndTZ2U5blVBQ2RtL1JHQTd0Wm9nTE95L2doQWQyczB3UHI3ZmhHQTd0Wm9nUFVIQWVodWpRWllmeENBN3Rab2dETkJBT2h1amIzcmNQMUhBS3kvQmhTUHd2b2pBSVpHQTZ3L0NJQ2gwUURyandBNEFrTVRiNEQxUndBd05NVUdXSDhFQUVOVGJJRC8vRUFBTURURldmUjNua0VBREkycnNmVkhBTENrbVFiNDBUOElnSlVwcnFUMUJ3R3dNc1d0dFA0Z0FGYkdaN0grQ0FCV3h0dU05VWNBc0RMLytybjhYaE1JZ0pYeDZWei9RUURzWStZeit1RVBDSUNKS1g1UzZ3OEM0RkVzVHFyMUJ3SHdRQmFIMWZxREFIZ3NpL05xL1VFQVBKekZrZlVMU3lBQUdsQ2NXbi9uR1FUQVUycHcvYnNDQWZDc1pocmdSLzhnQUo3WTR2SmFmeEFBejIxeGY2MC9DSUNudDlnQTZ3OEM0Qmt1TnNENmd3QjRrb3NOOER0SUlBQWFVSDhQOEE4R0JNQWpIV3FBSC82QUFIaXdpdzJ3L2lBQUh1OWlBNncvQ0lDSHZOZ0E2dzhDNEZFdk5zRDZnd0I0NElzTjhNdEZJQUFhVUd5QXYvTU1BdURKcjc4SCtEY0FBdUQ1RHpYQWovNUJBRFNnMkFEckR3S2dBY1VHV0g4UUFBMG9Oc0Q2Z3dCb1FMRUIxaDhFUUFPS0RmRDdRaUFBR2xCL0QvRGxnZ0JvUUtnQmZ2Z0RBcUFCeFFaWWY5akhNQzZUVXpqWDdSanJEOTRBREFlK1JCQUE4NEd2RHdUQWlBQUlnQWJnV3dNQnNDYjR2a0FBYkFxK0tSQUF5NEx2Q0FIQXZ1RGJRUUN3TXZoZUVBQnNEYjRSQkFDTEF3Z0FHb0F2QWdIQTlPQXJRQUF3UUE0ZkJBQXo1TmhCQURCR0Rod0VBSlBrcUVFQU1FeUFBS0FCVGhnRUFBdmxiRUVBc0ZOT0ZRUUFhK1U4UVFDd1dVNFNCQURMNVF4QkFMQmZUZzhFQUNzR0NBQWE0TkJBQURCbmpnc0VBS1Btb0VBQU1HMk9DQUhBd09Gd0VBRE1ISTRGQWNEWUFRS0FCamdORUFDc25uTUFBY0QyT1FFUUFDeWd6dzRDZ0IzMHFVRUFzSVkrTHdnQU50RW5CUUhBTWdJQ2dBYjRnQ0FBbUVnZkRRUUFRK2xEZ1FCZ0xuMGNFQUNNcGc4Q0FvRHB0UDRnQUJoUVFBRFFBUFVDQWNDU1duOFFBT3lwOVFjQm9MdXExaDhFZ09LMlduOFFBSW9MYS8xQkFDanVyUFVIQWNEYUFnSkFwZ0dDQkFKQWNYYXRQd2dBeGZHMS9pQUFGQ2ZZK29NQVVHeUE5WWVQRE9NeU9RVzI4NXhYNncvZUFQQXFZUDNCR3dCZUJVdy9lQVBBcTREMUIyOEFlQlV3L1NBQUtJSGRCd0ZBQ2V3K0NBQUFQK00vZ1FFRUFBQUJBRUFBQUJBQUFBUUFBQUVBUUFBQUVBQUFCQUFBQVFCQUFBQVFBQUFFQUFBQkFFQUFBQkFBQUFRQUFBRUFRQUFBRUFBQUJBQUFBUUJBQUFBRUFBQUJBRUFBQUJBQUFBUUFBQUVBUUFBQUVBQUFCQUFBQVFCQUFBQVFBQUFFQUFBQkFFQUFBQkFBQUFRQUFBRUFRQUFBRUFBQUJBQUFBUUJBQUFBRXdCRUFDQUFBQWdDQUFBQWdBQUFJQUFBQ0FJQUFBQ0FBQUFnQUFBSUFnQUFBSUFBQUNBQUFBZ0NBQUFBZ0FBQUlBQUFDQUlBQUFDQUFBQWdBQUFJQWdBQUFDQUFBQWdDQUFBQWdBQUFJQUFBQ0FJQUFBQ0FBQUFnQUFBSUFnQUFBSUFBQUNBQUFBZ0NBQUFBZ0FBQUlBQUFDQUlBQUFDQUFBQWdBQUFJQWdBQUFDQUFBQWdDQUFBQWdBQUFJQUFBQ0FJQUFBQ0FBQUFnQUFBSUFnQUFBSUFBQUNBQUFBZ0NBQUFBZ0FBQUlBQUFDQUlBQUFDQUFBQWdBQUFJQWdBQUFJQUFBQWdDQUFBQWdBQUFJQUFBQ0FJQUFBQ0FBQUp6S0N3U1ZkMGhFZDZLUUFBQUFBRWxGVGtTdVFtQ0MiLCAic2l6ZXMiOiAiNTEyeDUxMiIsICJ0eXBlIjogImltYWdlL3BuZyIsICJwdXJwb3NlIjogImFueSJ9XX0=">
+<meta name="apple-mobile-web-app-title" content="Life Tracking">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAACb0lEQVR42u3d3U0DMRCF0Q19IDqg/zroIKIRXnnhR8l6547nnAIQMJ+8dpQ4xwEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHC5++t75i/2YjYJZWT2IY6UNSOwD3EEPU3S+hBHXDE5iYgjcRMa0oc4Qo8nCX2II/fgWt6HOELLSOhDHLlllPdxM7PkMr57+/ywcigjZQkRx7jIxLHnRC9+sohDGeJQhjjG7g/EMbSMkmVDHMoQR1uFZYjDJlQcyhCHMsShDHFMPZ7kEIeDqziUIY6+0soQh02oOJQhDmWIw8FVHI4n4lCGOGhWhjhsQnvGEbXvG1hGbhxRN2XNLCM0jqibssaWkRhH1E1Zc17SaBDHT8MoGdK0g2t0HFHXZCkjKI4u12TNKSMljrRrsiZvQrPiSLsmSxkpcaRdk6WMlDiemcSKPpSREsfzkzi3j+EvaQTFcdYk0n7OTstGWRwn/vvSVqBtyqh8rET1oYy4DWlCHzahuUfZ2j6UER1HYR/KaBBHSR8Orm3iuLgPx5NmcVzWhzJaxtHufLt3GUfg2wSX9mET2juOdX0oY4c4VvShjAdEf41X4IFzThlH+MchR01CHL37mBZrgw9Sh4xk4DLW41P25YOZ+YBrcwVD4XjGbn063c9RMqTJm+Jml7dcPKrhx6V+N/s434qjvg8Vdr0TbPXklHG0vjBu3fyU0T6ORVNUxiZxnD5LZWwVx4kTVcaGcZwyV2VsG4fpimNVH8LaP47HxqyMKXEo40S3Lf+q/7z5VBZDV44/B6+MuSvHL0uILAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIMQXp1knlktOD6oAAAAASUVORK5CYII=">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAACb0lEQVR42u3d3U0DMRCF0Q19IDqg/zroIKIRXnnhR8l6547nnAIQMJ+8dpQ4xwEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHC5++t75i/2YjYJZWT2IY6UNSOwD3EEPU3S+hBHXDE5iYgjcRMa0oc4Qo8nCX2II/fgWt6HOELLSOhDHLlllPdxM7PkMr57+/ywcigjZQkRx7jIxLHnRC9+sohDGeJQhjjG7g/EMbSMkmVDHMoQR1uFZYjDJlQcyhCHMsShDHFMPZ7kEIeDqziUIY6+0soQh02oOJQhDmWIw8FVHI4n4lCGOGhWhjhsQnvGEbXvG1hGbhxRN2XNLCM0jqibssaWkRhH1E1Zc17SaBDHT8MoGdK0g2t0HFHXZCkjKI4u12TNKSMljrRrsiZvQrPiSLsmSxkpcaRdk6WMlDiemcSKPpSREsfzkzi3j+EvaQTFcdYk0n7OTstGWRwn/vvSVqBtyqh8rET1oYy4DWlCHzahuUfZ2j6UER1HYR/KaBBHSR8Orm3iuLgPx5NmcVzWhzJaxtHufLt3GUfg2wSX9mET2juOdX0oY4c4VvShjAdEf41X4IFzThlH+MchR01CHL37mBZrgw9Sh4xk4DLW41P25YOZ+YBrcwVD4XjGbn063c9RMqTJm+Jml7dcPKrhx6V+N/s434qjvg8Vdr0TbPXklHG0vjBu3fyU0T6ORVNUxiZxnD5LZWwVx4kTVcaGcZwyV2VsG4fpimNVH8LaP47HxqyMKXEo40S3Lf+q/7z5VBZDV44/B6+MuSvHL0uILAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIMQXp1knlktOD6oAAAAASUVORK5CYII=">
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIkxpZmUgVHJhY2tpbmciLCAic2hvcnRfbmFtZSI6ICJMaWZlIFRyYWNraW5nIiwgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsICJiYWNrZ3JvdW5kX2NvbG9yIjogIiMwMDAwMDAiLCAidGhlbWVfY29sb3IiOiAiIzAwMDAwMCIsICJzdGFydF91cmwiOiAiLiIsICJpY29ucyI6IFt7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQWdBQUFBSUFDQUlBQUFCN0drT3RBQUFIeDBsRVFWUjQydTNjNFkycVFBQkdVY1kraUIzUWZ4MTJRR3pFQ3Z4aEZNSjR6K25BOGZIZFlkOW1sd1VBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQURnblgzZEhNSkVibzRBK09INmE0QUFBTjI3dndZSUFGQmNmdzBRQUVBVk5oa1FBS0IxL2ZjcUlBQkFmZjAxUUFDQTd2cHJnQUFBM2ZYWEFBRUF1dXV2QVFJQWROZGZBeTVvT0FMZy9BVy9QeDhPMHhzQUlDUUlBRkJhYlEwUUFLQjdaOWNBQVFDSzY2OEJBZ0IwMTE4REJBRG9ycjhHQ0FEUVhYOE5FQUJBYi93RmFRRUFZdGQvcndJQ0FOVFhYd01FQU9pdXZ3WUlBRkJmWGcwUUFLQzd1Um9nQUVCM2JUWGdPUDRjTkRESHp2b0wwdDRBQUlsQ0FJRFl0bXFBQUFEZFZkVUFBUUM2ZTZvQkFnQjBsMVFEQkFEb2JxZ0dmTSt2Z1lMMW41dGZEL1VHQUlnWkFnREVGbE1EQkFEb2JxVUdDQUFRWFVuL0V5QUFnUFZIQUFEcmp3Q0E5WGNJQ0FCWWY5ZC9CQUN3L2dJQXVQNWJmd0VBckwvMUZ3REErbHQvQVFDc3YvVVhBTUQ2VzM4QkFLdy9BZ0RnK2k4QWdPdS85UmNBd1BwYmZ3RUFyTC8xRndEQStsdC9BUUNzdi9VWEFNRDZJd0NBOVhmOUZ3QWd5Zm9MQUZDOC9sdC9BUUNzUHdJQVdIOEVBS3kvOVVjQXdQcGJmd1FBckQ4SUFPRDZqd0NBNjcvMVJ3REErbHQvQkFDc3YvVkhBTUQ2VzM4QkFLeS85UmNBd1BvakFJRDFkLzBYQUFEckx3Q0E2Ny8xRndEQStsdC9BUUNzdi9VWEFNRDZXMzhCQUt5LzlSY0FvTGYrQ0FBUTVmb3ZBRUR4K20vOUJRQ3cvZ2dBWVAwUkFMRCsxaDhCQU90di9SRUFzUDRnQUdEOVhmOFJBTUQ2SXdEZyttLzlFUUN3L3RZZkFRRHJiLzBSQUxEKzFoOEJBT3R2L1JFQXNQNGdBSURyUHdJQXJ2L1dYd0FBNjIvOUJRQ3cvdFpmQUFEcmIvMEZBTEQrMWw4QWdONzZJd0JBZFAxZC93VUFvME9SOVJjQUxycitHcURFMWg4QjZDNk9CbGgvNjQ4QWRCZEhBNnkvOVVjQXVvdWpBZGJmK2lNQTNjWFJBT3R2L1JHQTd1Sm9nUFVIQWVndWptM0M5UjhCNk40M05jRDEzL29qQU4yNTBRRHJiLzBSZ083Y2FJRDF0LzRJUUhkdU5NRDZXMzhFb0RzM0d1QVlyVDhDMEowYkRYQ0FJQURkdVRGaGpzNzFId0hvem8wR1lQMFJnTzVsVXdPY21QVkhBTHBib3dIT3l2b2pBTjJ0MFFEcjcvdEZBTHBib3dIV0h3U2d1elVhWVAxQkFMcGJvd0hPQkFHZ3V6WDJyc1AxSHdHdy9ocFFQQXJyandBWUdnMncvaUFBaGtZRHJEOEM0QWdNVGJ3QjFoOEJ3TkFVRzJEOUVRQU1UYkVCL3ZNREFjRFFGR2ZSMzNrR0FUQTByc2JXSHdIQWttWWE0RWYvSUFCV3ByaVMxaDhFd01vVXQ5TDZnd0JZR1ovRitpTUFXQmx2TTlZZkFjREsvT3ZuOG50TklBQld4cWR6L1FjQnNJK1p6K2lIUHlBQUpxYjRTYTAvQ0lCSHNUaXAxaDhFd0FOWkhGYnJEd0xnc1N6T3EvVUhBZkJ3RmtmV0x5eUJBR2hBY1dyOW5XY1FBRStwd2ZYdkNnVEFzNXBwZ0IvOWd3QjRZb3ZMYS8xQkFEeTN4ZjIxL2lBQW50NWlBNncvQ0lCbnVOZ0E2dzhDNEVrdU5zRHZJSUVBYUVEOVBjQS9HQkFBajNTb0FYNzRBd0xnd1M0MndQcURBSGk4aXcydy9pQUFIdkppQTZ3L0NJQkh2ZGdBNnc4QzRJRXZOc0F2RjRFQWFFQ3hBZjdPTXdpQUo3LytIdURmQUFpQTV6L1VBRC82QndIUWdHSURyRDhJZ0FZVUcyRDlRUUEwb05nQTZ3OENvQUhGQmxoL0VBQU5LRGJBN3d1QkFHaEEvVDNBbHdzQ29BR2hCdmpoRHdpQUJoUWJZUDNoSE1NUlRIYzd4dnFETndERGdTOFJCTUI4NE9zREFUQWlBQUtnQWZqV1FBQ3NDYjR2RUFDYmdtOEtCTUN5NER0Q0FMQXYrSFlRQUt3TXZoY0VBRnVEYndRQndPSUFBb0FHNEl0QUFEQTkrQW9RQUF5UXd3Y0J3QXc1ZGhBQWpKRURCd0hBSkRscUVBQU1FeUFBYUlBVEJnSEFRamxiRUFEc2xGTUZBY0JhT1U4UUFHeVdrd1FCd0hJNVF4QUE3SmZUQXdIQWlnRUNnQVk0TkJBQXpKbmpBZ0hBcURrb0VBQk1teU5DQURCd09Cd0VBRE9IWTBFQU1IYUFBS0FCVGdNRUFLdm5IRUFBc0gxT0FBUUFDK2l6Z3dCZ0IzMXFFQUNzb2M4TEFvQk45RWxCQUxDTWdBQ2dBVDRnQ0FBbTBrY0RBY0JRK2xBZ0FKaExId2NFQUtQcGc0QUFZRHF0UHdnQUJoUVFBRFJBdlVBQXNLVFdId1FBZTJyOVFRRG9ycXIxQndHZ3VLM1dId1NBNHNKYWZ4QUFpanRyL1VFQXNMYUFBSkJwZ0NDQkFGQ2NYZXNQQWtCeGZLMC9DQURGQ2JiK0lBQVVHMkQ5NFNQREVYQ29mZDJzUDNnRHdLdUE5UWR2QUhnVk1QM2dEUUN2QXRZZnZBSGdWY0QwZ3dDZ0JIWWZCQUFsc1BzQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUUwdnJBUlZVYkMySHU0QUFBQUFTVVZPUks1Q1lJST0iLCAic2l6ZXMiOiAiNTEyeDUxMiIsICJ0eXBlIjogImltYWdlL3BuZyIsICJwdXJwb3NlIjogImFueSJ9XX0=">
 <style>
 :root{
-  --bg:#f3f6f4;--surface:#ffffff;--ink:#14231d;--muted:#5c6b64;--line:#d4ded9;
-  --done:#0f8a5f;--done-ink:#ffffff;--accent:#e0a100;--bar:#dfe8e3;
-  color-scheme:light;
+  --bg:#000000;--surface:#121212;--ink:#f5f5f5;--muted:#a0a0a0;--line:#2c2c2c;
+  --done:#e11d2e;--done-ink:#ffffff;--accent:#ff9f1c;--bar:#262626;
+  color-scheme:dark;
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px);
   padding-bottom:env(safe-area-inset-bottom,0px);
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --bg:#0f1a16;--surface:#16251f;--ink:#e8f1ec;--muted:#93a69c;--line:#2a3d35;
-    --done:#2fc48d;--done-ink:#07140e;--accent:#f2b929;--bar:#22352d;
-    color-scheme:dark;
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#0f1a16;--surface:#16251f;--ink:#e8f1ec;--muted:#93a69c;--line:#2a3d35;
-  --done:#2fc48d;--done-ink:#07140e;--accent:#f2b929;--bar:#22352d;
-  color-scheme:dark;
 }
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
@@ -50,9 +39,9 @@ h1{font-size:1.6rem;margin:0 0 4px;letter-spacing:-.01em}
 .actions{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
 button.act{font:inherit;font-weight:600;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
 button.act.main{background:var(--done);border-color:var(--done);color:var(--done-ink)}
-button.act.danger{color:#c0392b}
+button.act.danger{color:#ff5a66}
 button.act:focus-visible,.d:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.confirm{display:none;align-items:center;gap:8px;flex-wrap:wrap;width:100%;padding:10px 12px;border:1px solid #c0392b;border-radius:10px;background:var(--surface)}
+.confirm{display:none;align-items:center;gap:8px;flex-wrap:wrap;width:100%;padding:10px 12px;border:1px solid #ff5a66;border-radius:10px;background:var(--surface)}
 .confirm.show{display:flex}
 h2{font-size:1rem;margin:22px 0 8px;display:flex;justify-content:space-between;align-items:baseline}
 h2 small{font-weight:400;color:var(--muted)}
@@ -62,11 +51,76 @@ h2 small{font-weight:400;color:var(--muted)}
 .d[aria-pressed="true"]::after{content:" ✓";font-size:.7rem}
 .note{margin-top:26px;color:var(--muted);font-size:.85rem}
 @media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+
+.tabs{display:flex;gap:6px;background:var(--bar);padding:4px;border-radius:12px;margin-bottom:18px}
+.tab{flex:1;font:inherit;font-weight:700;padding:10px;border:0;border-radius:9px;background:transparent;color:var(--muted);cursor:pointer}
+.tab[aria-selected="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.tab:focus-visible,.nav:focus-visible,.c:focus-visible,.p:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hide{display:none}
+.mh{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.mh b{font-size:1.15rem}
+.nav{font:inherit;font-size:1.3rem;width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.wk,.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.wk span{text-align:center;font-size:.75rem;color:var(--muted);padding-bottom:4px}
+.c{font:inherit;position:relative;height:52px;border-radius:9px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;padding:4px 0 0;display:flex;flex-direction:column;align-items:center;justify-content:space-between}
+.c.e{visibility:hidden}
+.c .n{font-size:.85rem;font-variant-numeric:tabular-nums}
+.c .dots{display:flex;gap:2px;padding-bottom:6px}
+.c .dots i{width:5px;height:5px;border-radius:50%;background:var(--bar)}
+.c .dots i.on{background:var(--done)}
+.c.full{background:var(--done);border-color:var(--done);color:var(--done-ink);font-weight:700}
+.c.full .dots i{background:var(--done-ink)}
+.c.today{border:2px solid var(--accent)}
+.c.sel{outline:3px solid var(--ink);outline-offset:1px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:16px}
+.panel h3{margin:0 0 10px;font-size:1.05rem}
+.p{font:inherit;width:100%;display:flex;justify-content:space-between;align-items:center;text-align:left;padding:12px 14px;margin-bottom:8px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.p small{color:var(--muted);display:block;font-size:.78rem}
+.p .t{font-size:1.3rem;opacity:.25}
+.p[aria-pressed="true"]{background:var(--done);border-color:var(--done);color:var(--done-ink)}
+.p[aria-pressed="true"] small{color:var(--done-ink);opacity:.85}
+.p[aria-pressed="true"] .t{opacity:1}
+
+.tabs{overflow-x:auto}
+.tab{flex:1 0 auto;white-space:nowrap;padding:10px 16px}
+.c .q{font-size:.72rem;padding-bottom:6px;min-height:1.1em;font-variant-numeric:tabular-nums}
+.step{display:flex;align-items:center;justify-content:center;gap:18px;margin:6px 0 14px}
+.step button{font:inherit;font-size:1.7rem;width:54px;height:54px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.step button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.step b{font-size:2rem;min-width:70px;text-align:center;font-variant-numeric:tabular-nums}
+.lbl{text-align:center;color:var(--muted);font-size:.85rem;margin-top:-10px;margin-bottom:12px}
+button.act:disabled{opacity:.45;cursor:not-allowed}
+.sec{margin-top:26px}
+.sec h3{margin:0 0 4px;font-size:1.05rem}
+.sec p{margin:0 0 10px;color:var(--muted);font-size:.88rem}
+
+.c.bad{background:#3d3d3d;border-color:#6b6b6b;color:#fff;font-weight:700}
+.p.bad[aria-pressed="true"]{background:#3d3d3d;border-color:#8a8a8a;color:#fff}
+.p.bad[aria-pressed="true"] small{color:#fff;opacity:.85}
+
+.c.half{background:var(--accent);border-color:var(--accent);color:#1a1300;font-weight:700}
+
+.qi{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px}
+.qi small{display:block;color:var(--accent);font-weight:700;font-size:.75rem;margin-bottom:2px}
+.qi div{font-weight:600}
+.qi button{margin-top:8px;font-size:.8rem;padding:6px 10px}
+.ta{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);margin-bottom:8px;resize:vertical}
+.ta:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+.frow{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.frow small{display:block;color:var(--muted);font-weight:400}
+.frow b{font-weight:600}
+.frow button{margin-top:0;white-space:nowrap}
+.scroll{max-height:300px;overflow-y:auto;margin-bottom:8px}
 </style>
 </head>
 <body>
 <main>
-  <h1>1000 Din Streak</h1>
+  <h1>Life Tracking</h1>
+  <p class="sub">Roz ka hisaab, apne phone mein.</p>
+  <div class="tabs" role="tablist"><button class="tab" role="tab" id="tabS" aria-selected="true">Streak</button><button class="tab" role="tab" id="tabN" aria-selected="false">Namaz</button><button class="tab" role="tab" id="tabQ" aria-selected="false">Quran</button><button class="tab" role="tab" id="tabM" aria-selected="false">Social Media</button><button class="tab" role="tab" id="tabG" aria-selected="false">Gym + Run</button><button class="tab" role="tab" id="tabJ" aria-selected="false">Junk Food</button><button class="tab" role="tab" id="tabK" aria-selected="false">Allah / Nafs</button><button class="tab" role="tab" id="tabH" aria-selected="false">Stay Hard</button><button class="tab" role="tab" id="tabB" aria-selected="false">Bahane</button><button class="tab" role="tab" id="tabC" aria-selected="false">Calories</button><button class="tab" role="tab" id="tabD" aria-selected="false">Goggins</button></div>
+  <div id="viewS">
+  <p style="font-weight:700;margin:0 0 2px">1000 Din Streak</p>
   <p class="sub">Jis din kaam ho jaye, uska number tap karke check karein.</p>
 
   <div class="stats">
@@ -88,7 +142,231 @@ h2 small{font-weight:400;color:var(--muted)}
   </div>
 
   <div id="sections"></div>
-  <p class="note">Aapke checks sirf is device mein save hote hain. Phone par menu se "Add to Home Screen" chunein.</p>
+  
+  </div>
+  <div id="viewN" class="hide">
+    <div class="stats">
+      <div class="stat"><b id="nMonth">0</b><span>Is mahine ki namaz</span></div>
+      <div class="stat"><b id="nFull">0</b><span>Poore 5 wale din</span></div>
+      <div class="stat hot"><b id="nRun">0</b><span>Lagatar poore din</span></div>
+    </div>
+    <div class="mh"><button class="nav" id="prev" aria-label="Pichla mahina">‹</button><b id="mTitle"></b><button class="nav" id="nextM" aria-label="Agla mahina">›</button></div>
+    <div class="wk"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+    <div class="cal" id="cal"></div>
+    <div class="panel">
+      <h3 id="dTitle"></h3>
+      <div id="plist"></div>
+      <button class="act main" id="all">Sab 5 ada ho gayi</button>
+    </div>
+  </div>
+  <div id="viewQ" class="hide">
+    <div class="stats">
+      <div class="stat"><b id="qDays">0</b><span>Is mahine padha</span></div>
+      <div class="stat"><b id="qPages">0</b><span>Safhay is mahine</span></div>
+      <div class="stat hot"><b id="qRun">0</b><span>Lagatar din</span></div>
+    </div>
+    <div class="mh"><button class="nav" id="qPrev" aria-label="Pichla mahina">‹</button><b id="qMT"></b><button class="nav" id="qNext" aria-label="Agla mahina">›</button></div>
+    <div class="wk"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+    <div class="cal" id="qCal"></div>
+    <div class="panel">
+      <h3 id="qTitle"></h3>
+      <div class="step"><button id="qDec" aria-label="Ek safha kam">−</button><b id="qNum">0</b><button id="qInc" aria-label="Ek safha zyada">+</button></div>
+      <div class="lbl">safhay (pages) padhe</div>
+      <button class="p" id="qDone" aria-pressed="false" style="margin-bottom:0"><span>Aaj ki tilawat ho gayi<small>Safhay likhe bina bhi check kar sakte hain</small></span><span class="t">✓</span></button>
+    </div>
+    <div class="sec">
+      <h3>Para ka hisaab</h3>
+      <p id="qParaTxt"></p>
+      <div class="grid" id="paras"></div>
+      <div class="actions" style="margin-top:12px;margin-bottom:0"><button class="act main" id="qKhatam" disabled>Khatam ho gaya, naya shuru karein</button></div>
+    </div>
+  </div>
+  <div id="viewM" class="hide">
+    <div class="stats">
+      <div class="stat"><b id="mClean">0</b><span>Is mahine saaf din</span></div>
+      <div class="stat hot"><b id="mRun">0</b><span>Abhi ki streak</span></div>
+      <div class="stat"><b id="mBest">0</b><span>Sabse lambi streak</span></div>
+    </div>
+    <div class="mh"><button class="nav" id="mPrev" aria-label="Pichla mahina">‹</button><b id="mMT"></b><button class="nav" id="mNext" aria-label="Agla mahina">›</button></div>
+    <div class="wk"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+    <div class="cal" id="mCal"></div>
+    <div class="panel">
+      <h3 id="mTitle"></h3>
+      <button class="p" id="mOk" aria-pressed="false"><span>Social media se door raha<small>Laal din, streak badhti hai</small></span><span class="t">✓</span></button>
+      <button class="p bad" id="mBad" aria-pressed="false" style="margin-bottom:0"><span>Social media use kiya<small>Grey din, streak toot jati hai</small></span><span class="t">✗</span></button>
+    </div>
+  </div>
+  <div id="viewG" class="hide">
+    <div class="stats">
+      <div class="stat"><b id="gGym">0</b><span>Gym ke din</span></div>
+      <div class="stat"><b id="gKm">0</b><span>Running (km)</span></div>
+      <div class="stat hot"><b id="gRun">0</b><span>Lagatar din</span></div>
+    </div>
+    <div class="mh"><button class="nav" id="gPrev" aria-label="Pichla mahina">‹</button><b id="gMT"></b><button class="nav" id="gNext" aria-label="Agla mahina">›</button></div>
+    <div class="wk"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+    <div class="cal" id="gCal"></div>
+    <p class="sub" style="margin:8px 0 0;font-size:.8rem">G = Gym, R = Running. Laal = dono ho gaye, naarangi = ek ho gaya.</p>
+    <div class="panel">
+      <h3 id="gTitle"></h3>
+      <button class="p" id="gGymB" aria-pressed="false"><span>Gym<small>Aaj workout kiya</small></span><span class="t">✓</span></button>
+      <button class="p" id="gRunB" aria-pressed="false"><span>Running<small>Daud lagayi</small></span><span class="t">✓</span></button>
+      <div class="step"><button id="gDec" aria-label="Aadha km kam">−</button><b id="gNum">0</b><button id="gInc" aria-label="Aadha km zyada">+</button></div>
+      <div class="lbl" style="margin-bottom:0">kilometer daude (har tap par 0.5 km)</div>
+    </div>
+  </div>
+  <div id="viewJ" class="hide">
+    <div class="stats">
+      <div class="stat"><b id="jClean">0</b><span>Is mahine saaf din</span></div>
+      <div class="stat hot"><b id="jRun">0</b><span>Abhi ki streak</span></div>
+      <div class="stat"><b id="jBest">0</b><span>Sabse lambi streak</span></div>
+    </div>
+    <div class="mh"><button class="nav" id="jPrev" aria-label="Pichla mahina">‹</button><b id="jMT"></b><button class="nav" id="jNext" aria-label="Agla mahina">›</button></div>
+    <div class="wk"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+    <div class="cal" id="jCal"></div>
+    <div class="panel">
+      <h3 id="jTitle"></h3>
+      <button class="p" id="jOk" aria-pressed="false"><span>Bahar ka kuch nahi khaya<small>Laal din, streak badhti hai</small></span><span class="t">✓</span></button>
+      <button class="p bad" id="jBad" aria-pressed="false" style="margin-bottom:0"><span>Bahar ka khaya (junk food)<small>Grey din, streak toot jati hai</small></span><span class="t">✗</span></button>
+    </div>
+  </div>
+  <div id="viewK" class="hide">
+    <div class="stats">
+      <div class="stat"><b id="kClean">0</b><span>Is mahine Allah ke din</span></div>
+      <div class="stat hot"><b id="kRun">0</b><span>Abhi ki streak</span></div>
+      <div class="stat"><b id="kBest">0</b><span>Sabse lambi streak</span></div>
+    </div>
+    <div class="mh"><button class="nav" id="kPrev" aria-label="Pichla mahina">‹</button><b id="kMT"></b><button class="nav" id="kNext" aria-label="Agla mahina">›</button></div>
+    <div class="wk"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+    <div class="cal" id="kCal"></div>
+    <div class="panel">
+      <h3 id="kTitle"></h3>
+      <button class="p" id="kOk" aria-pressed="false"><span>Allah mera khuda hai<small>Aaj Allah ki marzi par chala</small></span><span class="t">✓</span></button>
+      <button class="p bad" id="kBad" aria-pressed="false" style="margin-bottom:0"><span>Mera nafs<small>Aaj nafs ki marzi par chala</small></span><span class="t">✗</span></button>
+    </div>
+  </div>
+  <div id="viewH" class="hide">
+    <p class="sub" style="font-weight:700;margin-bottom:12px">Stay Hard. Dil aur dimagh mere gulam hain, main unka nahi.</p>
+    <div class="stats">
+      <div class="stat"><b id="hClean">0</b><span>Is mahine meri jeet</span></div>
+      <div class="stat hot"><b id="hRun">0</b><span>Abhi ki streak</span></div>
+      <div class="stat"><b id="hBest">0</b><span>Sabse lambi streak</span></div>
+    </div>
+    <div class="mh"><button class="nav" id="hPrev" aria-label="Pichla mahina">‹</button><b id="hMT"></b><button class="nav" id="hNext" aria-label="Agla mahina">›</button></div>
+    <div class="wk"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+    <div class="cal" id="hCal"></div>
+    <div class="panel">
+      <h3 id="hTitle"></h3>
+      <button class="p" id="hOk" aria-pressed="false"><span>Maine unhein gulam banaya<small>Dil-dimagh ne aaj meri baat maani</small></span><span class="t">✓</span></button>
+      <button class="p bad" id="hBad" aria-pressed="false" style="margin-bottom:0"><span>Unhon ne mujhe gulam banaya<small>Maine aaj dil-dimagh ki baat mani</small></span><span class="t">✗</span></button>
+    </div>
+  </div>
+  <div id="viewD" class="hide">
+    <div class="panel" style="margin-top:0;text-align:center">
+      <small style="color:var(--muted)">Aaj ki line</small>
+      <small id="dTag" style="display:block;color:var(--accent);font-weight:700;margin-top:6px"></small>
+      <p id="dQuote" style="font-size:1.3rem;font-weight:700;margin:6px 0 14px"></p>
+      <button class="act main" id="dNext">Agli line</button>
+    </div>
+    <div class="sec"><h3>Saari lines</h3><p>David Goggins ke mashhoor khayalat, Hinglish mein. Ye unke hu-ba-hu alfaz nahi, mafhoom hain.</p><div id="dList"></div></div>
+    <div class="sec"><h3>Apni line jodein</h3><p>Koi exact line yaad ho ya pasand aaye, yahan likh kar save kar lein.</p>
+      <textarea class="ta" id="dIn" rows="3" placeholder="Yahan line likhein"></textarea>
+      <button class="act main" id="dAdd">Line save karein</button></div>
+  </div>
+  <div id="viewC" class="hide">
+    <div class="stats">
+      <div class="stat"><b id="ccDay">0</b><span>Is din ki kcal</span></div>
+      <div class="stat hot"><b id="ccAvg">0</b><span>Roz ka average</span></div>
+      <div class="stat"><b id="ccDays">0</b><span>Din likhe (mahina)</span></div>
+    </div>
+    <div class="mh"><button class="nav" id="ccPrev" aria-label="Pichla mahina">‹</button><b id="ccMT"></b><button class="nav" id="ccNext" aria-label="Agla mahina">›</button></div>
+    <div class="wk"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+    <div class="cal" id="ccCal"></div>
+    <div class="panel">
+      <h3 id="ccTitle"></h3>
+      <div style="text-align:center;margin-bottom:6px"><b id="ccSum" style="font-size:2.2rem;font-variant-numeric:tabular-nums">0</b> <span style="color:var(--muted)">kcal</span></div>
+      <div class="lbl" id="ccGoalNote" style="margin-top:0"></div>
+      <div id="ccList"></div>
+      <input class="ta" id="ccName" type="text" maxlength="60" placeholder="Kya khaya (zaroori nahi)">
+      <input class="ta" id="ccKcal" type="number" inputmode="numeric" min="1" max="10000" placeholder="Calories (kcal)">
+      <button class="act main" id="ccAdd">Calories add karein</button>
+    </div>
+    <div class="panel">
+      <h3>Free: khane ki list (bina key ke)</h3>
+      <p class="sub" style="font-size:.85rem;margin:0 0 10px">Roz ke khane ka andaza pehle se likha hai. Khana dhoondein aur Add dabayein. Asli quantity ke hisaab se farq ho sakta hai.</p>
+      <div class="lbl" style="margin:0 0 4px;color:var(--ink);font-weight:700;text-align:center">Kitni quantity</div>
+      <div class="step" style="margin-top:0"><button id="fQd" aria-label="Quantity kam">−</button><b id="fQ">1</b><button id="fQu" aria-label="Quantity zyada">+</button></div>
+      <input class="ta" id="fSearch" type="search" placeholder="Dhoondein: roti, chawal, chai...">
+      <div class="scroll" id="fList"></div>
+      <div class="lbl" id="fMsg" style="text-align:left;margin:0" role="status"></div>
+    </div>
+    <div class="panel">
+      <h3>Free: packet wale khane (online)</h3>
+      <p class="sub" style="font-size:.85rem;margin:0 0 10px">Biscuit, chips, drink jaisi packet ki cheezein naam se dhoondein (Open Food Facts, free). Internet chahiye. Ghar ka khana yahan aksar nahi milta, uske liye upar wali list use karein.</p>
+      <input class="ta" id="oSearch" type="search" placeholder="Jaise: oreo, lays, cola">
+      <div class="actions" style="margin-bottom:8px"><button class="act main" id="oGo">Dhoondein</button></div>
+      <label for="oGrams" style="font-size:.85rem;color:var(--muted)">Kitne gram khaye</label>
+      <input class="ta" id="oGrams" type="number" inputmode="numeric" min="1" max="5000" value="100">
+      <div class="scroll" id="oList"></div>
+      <div class="lbl" id="oMsg" style="text-align:left;margin:0" role="status"></div>
+    </div>
+    <div class="panel">
+      <h3>Photo se calories (AI)</h3>
+      <p class="sub" style="font-size:.85rem;margin:0 0 10px">Khane ki photo lein, AI andaza lagayega. Iske liye neeche setting mein key chahiye (Gemini ki free mil jati hai). Ye sirf andaza hota hai, bilkul sahi nahi.</p>
+      <div class="actions" style="margin-bottom:10px">
+        <button class="act main" id="pCam">Camera kholein</button>
+        <label class="act" for="pFile" style="cursor:pointer">Gallery se chunein</label>
+        <input type="file" id="pFile" accept="image/*" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" aria-label="Gallery se photo chunein">
+      </div>
+      <video id="pVideo" playsinline muted style="display:none;width:100%;border-radius:12px;background:#000;margin-bottom:8px"></video>
+      <button class="act main" id="pSnap" style="display:none;width:100%;margin-bottom:8px">Photo kheinchein</button>
+      <img id="pImg" alt="Khane ki photo" style="display:none;width:100%;max-height:260px;object-fit:cover;border-radius:12px;margin-bottom:8px">
+      <div id="pStatus" class="lbl" style="margin:0 0 8px;text-align:left" role="status"></div>
+      <div id="pResult" style="display:none">
+        <div id="pItems"></div>
+        <label for="pKcal" style="font-size:.85rem;color:var(--muted)">Total kcal (aap badal sakte hain)</label>
+        <input class="ta" id="pKcal" type="number" inputmode="numeric" min="1" max="10000">
+        <button class="act main" id="pAdd">Calories mein add karein</button>
+      </div>
+      <details style="margin-top:14px">
+        <summary style="cursor:pointer;font-weight:700">Photo AI ki setting (key chahiye)</summary>
+        <label for="pProv" style="font-size:.85rem;color:var(--muted);display:block;margin-top:8px">Kaunsa AI</label>
+        <select class="ta" id="pProv"><option value="gemini">Gemini (free key)</option><option value="claude">Claude (paid key)</option></select>
+        <p class="sub" id="pKeyHelp" style="font-size:.82rem;margin:0 0 8px"></p>
+        <div id="pModelRow"><label for="pModel" style="font-size:.85rem;color:var(--muted)">Model ka naam (agar error aaye to badal sakte hain)</label>
+        <input class="ta" id="pModel" type="text" autocomplete="off" placeholder="gemini-2.5-flash"></div>
+        <input class="ta" id="ccKey" type="password" autocomplete="off" placeholder="Key yahan paste karein">
+        <button class="act" id="ccKeySave">Save karein</button>
+        <span id="ccKeyMsg" style="margin-left:8px;font-size:.85rem;color:var(--muted)"></span>
+      </details>
+    </div>
+    <div class="sec">
+      <h3>Roz ka goal (apni marzi se)</h3>
+      <p>Likhenge to upar dikhega ki goal mein kitni baaki hain. Hatane ke liye khali chhod kar save karein.</p>
+      <input class="ta" id="ccGoal" type="number" inputmode="numeric" min="0" max="20000" placeholder="Jaise 2000">
+      <button class="act" id="ccGoalSave">Goal save karein</button>
+    </div>
+  </div>
+  <div id="viewB" class="hide">
+    <p class="sub" style="font-weight:700;margin-bottom:12px">Dimagh bahane dega. Faisla mera hai.</p>
+    <div class="stats">
+      <div class="stat"><b id="bhSumG">0</b><span>Bahane aaye (mahina)</span></div>
+      <div class="stat"><b id="bhSumA">0</b><span>Maan liye</span></div>
+      <div class="stat hot"><b id="bhWin">0%</b><span>Nahi maane</span></div>
+    </div>
+    <div class="mh"><button class="nav" id="bhPrev" aria-label="Pichla mahina">‹</button><b id="bhMT"></b><button class="nav" id="bhNext" aria-label="Agla mahina">›</button></div>
+    <div class="wk"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+    <div class="cal" id="bhCal"></div>
+    <p class="sub" style="margin:8px 0 0;font-size:.8rem">Din ke neeche: nahi maane / kitne aaye. Laal = ek bhi nahi maana, grey = kam az kam ek maan liya.</p>
+    <div class="panel">
+      <h3 id="bhTitle"></h3>
+      <div class="lbl" style="margin:0 0 4px;color:var(--ink);font-weight:700">Dimagh ne kitne bahane diye</div>
+      <div class="step"><button id="bhGdec" aria-label="Ek bahana kam">−</button><b id="bhGnum">0</b><button id="bhGinc" aria-label="Ek bahana zyada">+</button></div>
+      <div class="lbl" style="margin:0 0 4px;color:var(--ink);font-weight:700">Un mein se kitno par maine amal kiya</div>
+      <div class="step"><button id="bhAdec" aria-label="Ek kam">−</button><b id="bhAnum">0</b><button id="bhAinc" aria-label="Ek zyada">+</button></div>
+      <div class="lbl" id="bhNote" style="margin-bottom:0"></div>
+    </div>
+  </div>
+  <p class="note">Aapke checks sirf is device mein save hote hain.</p>
 </main>
 
 <script>
@@ -159,6 +437,792 @@ h2 small{font-weight:400;color:var(--muted)}
   });
 
   render();
+})();
+
+(function(){
+
+  var NK="namaz:v1",nd={};
+  try{var r=localStorage.getItem(NK);if(r)nd=JSON.parse(r)||{};}catch(e){nd={};}
+  function nsave(){try{localStorage.setItem(NK,JSON.stringify(nd));}catch(e){}}
+  var P=[["Fajr","Subah"],["Zuhr","Dopahar"],["Asr","Shaam se pehle"],["Maghrib","Suraj ghurub hone par"],["Isha","Raat"]];
+  var MN=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  function pad(n){return n<10?"0"+n:""+n}
+  function key(y,m,d){return y+"-"+pad(m+1)+"-"+pad(d)}
+  function get(k){var s=nd[k];return (typeof s==="string"&&s.length===5)?s:"00000"}
+  function cnt(k){return get(k).split("1").length-1}
+  var now=new Date(),ty=now.getFullYear(),tm=now.getMonth(),td=now.getDate();
+  var vy=ty,vm=tm,sel=key(ty,tm,td);
+
+  function stats(){
+    var dim=new Date(vy,vm+1,0).getDate(),tot=0,full=0;
+    for(var d=1;d<=dim;d++){var c=cnt(key(vy,vm,d));tot+=c;if(c===5)full++;}
+    document.getElementById("nMonth").textContent=tot+"/"+(dim*5);
+    document.getElementById("nFull").textContent=full;
+    var run=0,dt=new Date(ty,tm,td);
+    if(cnt(key(ty,tm,td))<5)dt.setDate(dt.getDate()-1);
+    while(cnt(key(dt.getFullYear(),dt.getMonth(),dt.getDate()))===5){run++;dt.setDate(dt.getDate()-1);if(run>5000)break;}
+    document.getElementById("nRun").textContent=run;
+  }
+  function cal(){
+    document.getElementById("mTitle").textContent=MN[vm]+" "+vy;
+    var first=new Date(vy,vm,1).getDay(),dim=new Date(vy,vm+1,0).getDate(),el=document.getElementById("cal"),html="";
+    for(var i=0;i<first;i++)html+='<button class="c e" tabindex="-1" aria-hidden="true"></button>';
+    for(var d=1;d<=dim;d++){
+      var k=key(vy,vm,d),s=get(k),c=cnt(k),cl="c";
+      if(c===5)cl+=" full";if(vy===ty&&vm===tm&&d===td)cl+=" today";if(k===sel)cl+=" sel";
+      var dots="";for(var j=0;j<5;j++)dots+='<i class="'+(s[j]==="1"?"on":"")+'"></i>';
+      html+='<button class="'+cl+'" data-k="'+k+'" aria-label="'+d+" "+MN[vm]+", "+c+' namaz"><span class="n">'+d+'</span><span class="dots">'+dots+'</span></button>';
+    }
+    el.innerHTML=html;
+  }
+  function panel(){
+    var p=sel.split("-"),s=get(sel);
+    document.getElementById("dTitle").textContent=(+p[2])+" "+MN[+p[1]-1]+" ki namaz";
+    var h="";
+    for(var i=0;i<5;i++)h+='<button class="p" data-i="'+i+'" aria-pressed="'+(s[i]==="1")+'"><span>'+P[i][0]+'<small>'+P[i][1]+'</small></span><span class="t">✓</span></button>';
+    document.getElementById("plist").innerHTML=h;
+  }
+  function all(){stats();cal();panel();}
+
+  document.getElementById("cal").addEventListener("click",function(e){
+    var b=e.target.closest(".c");if(!b||!b.dataset.k)return;sel=b.dataset.k;all();
+  });
+  document.getElementById("plist").addEventListener("click",function(e){
+    var b=e.target.closest(".p");if(!b)return;
+    var a=get(sel).split("");a[+b.dataset.i]=a[+b.dataset.i]==="1"?"0":"1";
+    nd[sel]=a.join("");nsave();all();
+  });
+  document.getElementById("all").onclick=function(){nd[sel]="11111";nsave();all();};
+  document.getElementById("prev").onclick=function(){vm--;if(vm<0){vm=11;vy--;}all();};
+  document.getElementById("nextM").onclick=function(){vm++;if(vm>11){vm=0;vy++;}all();};
+  all();
+})();
+
+(function(){
+  var tabs=document.querySelectorAll(".tab"),views={tabS:"viewS",tabN:"viewN",tabQ:"viewQ",tabM:"viewM",tabG:"viewG",tabJ:"viewJ",tabK:"viewK",tabH:"viewH",tabB:"viewB",tabC:"viewC",tabD:"viewD"};
+  tabs.forEach(function(t){t.onclick=function(){
+    tabs.forEach(function(x){var on=x===t;x.setAttribute("aria-selected",String(on));document.getElementById(views[x.id]).classList.toggle("hide",!on);});
+  };});
+})();
+(function(){
+  var QK="quran:v1",q={days:{},paras:new Array(31).join("0"),khatam:0};
+  try{var r=localStorage.getItem(QK);if(r){var o=JSON.parse(r);if(o&&typeof o==="object"){
+    if(o.days&&typeof o.days==="object")q.days=o.days;
+    if(typeof o.paras==="string"&&o.paras.length===30)q.paras=o.paras;
+    q.khatam=+o.khatam||0;}}}catch(e){}
+  function save(){try{localStorage.setItem(QK,JSON.stringify(q));}catch(e){}}
+  var MN=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  function pad(n){return n<10?"0"+n:""+n}
+  function key(y,m,d){return y+"-"+pad(m+1)+"-"+pad(d)}
+  function day(k){var x=q.days[k];return (x&&typeof x==="object")?{d:x.d?1:0,p:Math.max(0,+x.p||0)}:{d:0,p:0}}
+  function done(k){var x=day(k);return x.d===1||x.p>0}
+  var now=new Date(),ty=now.getFullYear(),tm=now.getMonth(),td=now.getDate();
+  var vy=ty,vm=tm,sel=key(ty,tm,td);
+  function $(i){return document.getElementById(i)}
+
+  function stats(){
+    var dim=new Date(vy,vm+1,0).getDate(),dd=0,pp=0;
+    for(var d=1;d<=dim;d++){var k=key(vy,vm,d);if(done(k))dd++;pp+=day(k).p;}
+    $("qDays").textContent=dd+"/"+dim;$("qPages").textContent=pp;
+    var run=0,dt=new Date(ty,tm,td);
+    if(!done(key(ty,tm,td)))dt.setDate(dt.getDate()-1);
+    while(done(key(dt.getFullYear(),dt.getMonth(),dt.getDate()))){run++;dt.setDate(dt.getDate()-1);if(run>5000)break;}
+    $("qRun").textContent=run;
+  }
+  function cal(){
+    $("qMT").textContent=MN[vm]+" "+vy;
+    var first=new Date(vy,vm,1).getDay(),dim=new Date(vy,vm+1,0).getDate(),html="";
+    for(var i=0;i<first;i++)html+='<button class="c e" tabindex="-1" aria-hidden="true"></button>';
+    for(var d=1;d<=dim;d++){
+      var k=key(vy,vm,d),x=day(k),cl="c";
+      if(done(k))cl+=" full";if(vy===ty&&vm===tm&&d===td)cl+=" today";if(k===sel)cl+=" sel";
+      var t=x.p>0?x.p:(x.d?"✓":"");
+      html+='<button class="'+cl+'" data-k="'+k+'" aria-label="'+d+" "+MN[vm]+'"><span class="n">'+d+'</span><span class="q">'+t+'</span></button>';
+    }
+    $("qCal").innerHTML=html;
+  }
+  function panel(){
+    var p=sel.split("-"),x=day(sel);
+    $("qTitle").textContent=(+p[2])+" "+MN[+p[1]-1]+" ki tilawat";
+    $("qNum").textContent=x.p;
+    $("qDone").setAttribute("aria-pressed",String(done(sel)));
+  }
+  function paras(){
+    var c=0,g=$("paras");
+    if(!g.children.length){var h="";for(var i=0;i<30;i++)h+='<button class="d" type="button" data-i="'+i+'" aria-label="Para '+(i+1)+'">'+(i+1)+'</button>';g.innerHTML=h;}
+    for(var j=0;j<30;j++){var on=q.paras.charAt(j)==="1";if(on)c++;g.children[j].setAttribute("aria-pressed",String(on));}
+    $("qParaTxt").textContent=c+"/30 para poore"+(q.khatam?"  •  Khatam: "+q.khatam+" baar":"");
+    $("qKhatam").disabled=(c!==30);
+  }
+  function all(){stats();cal();panel();paras();}
+
+  $("qCal").addEventListener("click",function(e){var b=e.target.closest(".c");if(!b||!b.dataset.k)return;sel=b.dataset.k;all();});
+  $("qInc").onclick=function(){var x=day(sel);q.days[sel]={d:1,p:x.p+1};save();all();};
+  $("qDec").onclick=function(){var x=day(sel);if(x.p>0){q.days[sel]={d:x.d,p:x.p-1};save();all();}};
+  $("qDone").onclick=function(){
+    if(done(sel))q.days[sel]={d:0,p:0};else q.days[sel]={d:1,p:day(sel).p};
+    save();all();
+  };
+  $("paras").addEventListener("click",function(e){
+    var b=e.target.closest(".d");if(!b)return;var i=+b.dataset.i,a=q.paras.split("");
+    a[i]=a[i]==="1"?"0":"1";q.paras=a.join("");save();all();
+  });
+  $("qKhatam").onclick=function(){q.khatam++;q.paras=new Array(31).join("0");save();all();};
+  $("qPrev").onclick=function(){vm--;if(vm<0){vm=11;vy--;}all();};
+  $("qNext").onclick=function(){vm++;if(vm>11){vm=0;vy++;}all();};
+  all();
+})();
+
+(function(){
+  var SK="social:v1",sm={};
+  try{var r=localStorage.getItem(SK);if(r){var o=JSON.parse(r);if(o&&typeof o==="object")sm=o;}}catch(e){sm={};}
+  function save(){try{localStorage.setItem(SK,JSON.stringify(sm));}catch(e){}}
+  var MN=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  function pad(n){return n<10?"0"+n:""+n}
+  function key(y,m,d){return y+"-"+pad(m+1)+"-"+pad(d)}
+  function st(k){var v=sm[k];return v==="c"||v==="s"?v:""}
+  function $(i){return document.getElementById(i)}
+  var now=new Date(),ty=now.getFullYear(),tm=now.getMonth(),td=now.getDate();
+  var vy=ty,vm=tm,sel=key(ty,tm,td);
+
+  function best(){
+    var ks=Object.keys(sm).filter(function(k){return sm[k]==="c"&&/^\d{4}-\d{2}-\d{2}$/.test(k)}).sort(),b=0,run=0,prev=null;
+    ks.forEach(function(k){
+      var p=k.split("-"),t=new Date(+p[0],+p[1]-1,+p[2],12).getTime();
+      run=(prev!==null&&Math.round((t-prev)/864e5)===1)?run+1:1;
+      if(run>b)b=run;prev=t;
+    });
+    return b;
+  }
+  function stats(){
+    var dim=new Date(vy,vm+1,0).getDate(),c=0;
+    for(var d=1;d<=dim;d++)if(st(key(vy,vm,d))==="c")c++;
+    $("mClean").textContent=c+"/"+dim;
+    var run=0,dt=new Date(ty,tm,td),tk=key(ty,tm,td);
+    if(st(tk)!=="s"){
+      if(st(tk)!=="c")dt.setDate(dt.getDate()-1);
+      while(st(key(dt.getFullYear(),dt.getMonth(),dt.getDate()))==="c"){run++;dt.setDate(dt.getDate()-1);if(run>5000)break;}
+    }
+    $("mRun").textContent=run;
+    $("mBest").textContent=best();
+  }
+  function cal(){
+    $("mMT").textContent=MN[vm]+" "+vy;
+    var first=new Date(vy,vm,1).getDay(),dim=new Date(vy,vm+1,0).getDate(),html="";
+    for(var i=0;i<first;i++)html+='<button class="c e" tabindex="-1" aria-hidden="true"></button>';
+    for(var d=1;d<=dim;d++){
+      var k=key(vy,vm,d),s=st(k),cl="c";
+      if(s==="c")cl+=" full";if(s==="s")cl+=" bad";
+      if(vy===ty&&vm===tm&&d===td)cl+=" today";if(k===sel)cl+=" sel";
+      html+='<button class="'+cl+'" data-k="'+k+'" aria-label="'+d+" "+MN[vm]+'"><span class="n">'+d+'</span><span class="q">'+(s==="c"?"✓":(s==="s"?"✗":""))+'</span></button>';
+    }
+    $("mCal").innerHTML=html;
+  }
+  function panel(){
+    var p=sel.split("-");
+    $("mTitle").textContent=(+p[2])+" "+MN[+p[1]-1];
+    $("mOk").setAttribute("aria-pressed",String(st(sel)==="c"));
+    $("mBad").setAttribute("aria-pressed",String(st(sel)==="s"));
+  }
+  function all(){stats();cal();panel();}
+  function set(v){if(st(sel)===v)delete sm[sel];else sm[sel]=v;save();all();}
+
+  $("mCal").addEventListener("click",function(e){var b=e.target.closest(".c");if(!b||!b.dataset.k)return;sel=b.dataset.k;all();});
+  $("mOk").onclick=function(){set("c")};
+  $("mBad").onclick=function(){set("s")};
+  $("mPrev").onclick=function(){vm--;if(vm<0){vm=11;vy--;}all();};
+  $("mNext").onclick=function(){vm++;if(vm>11){vm=0;vy++;}all();};
+  all();
+})();
+
+(function(){
+  var GK="gymrun:v1",g={};
+  try{var r=localStorage.getItem(GK);if(r){var o=JSON.parse(r);if(o&&typeof o==="object")g=o;}}catch(e){g={};}
+  function save(){try{localStorage.setItem(GK,JSON.stringify(g));}catch(e){}}
+  var MN=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  function pad(n){return n<10?"0"+n:""+n}
+  function key(y,m,d){return y+"-"+pad(m+1)+"-"+pad(d)}
+  function day(k){var x=g[k];if(!x||typeof x!=="object")return {g:0,r:0,km:0};var km=Math.max(0,+x.km||0);return {g:x.g?1:0,r:(x.r||km>0)?1:0,km:km}}
+  function any(k){var x=day(k);return x.g===1||x.r===1}
+  function $(i){return document.getElementById(i)}
+  function fmt(n){return String(Math.round(n*10)/10)}
+  var now=new Date(),ty=now.getFullYear(),tm=now.getMonth(),td=now.getDate();
+  var vy=ty,vm=tm,sel=key(ty,tm,td);
+
+  function stats(){
+    var dim=new Date(vy,vm+1,0).getDate(),gy=0,km=0;
+    for(var d=1;d<=dim;d++){var x=day(key(vy,vm,d));gy+=x.g;km+=x.km;}
+    $("gGym").textContent=gy;$("gKm").textContent=fmt(km);
+    var run=0,dt=new Date(ty,tm,td);
+    if(!any(key(ty,tm,td)))dt.setDate(dt.getDate()-1);
+    while(any(key(dt.getFullYear(),dt.getMonth(),dt.getDate()))){run++;dt.setDate(dt.getDate()-1);if(run>5000)break;}
+    $("gRun").textContent=run;
+  }
+  function cal(){
+    $("gMT").textContent=MN[vm]+" "+vy;
+    var first=new Date(vy,vm,1).getDay(),dim=new Date(vy,vm+1,0).getDate(),html="";
+    for(var i=0;i<first;i++)html+='<button class="c e" tabindex="-1" aria-hidden="true"></button>';
+    for(var d=1;d<=dim;d++){
+      var k=key(vy,vm,d),x=day(k),cl="c";
+      if(x.g&&x.r)cl+=" full";else if(x.g||x.r)cl+=" half";
+      if(vy===ty&&vm===tm&&d===td)cl+=" today";if(k===sel)cl+=" sel";
+      html+='<button class="'+cl+'" data-k="'+k+'" aria-label="'+d+" "+MN[vm]+'"><span class="n">'+d+'</span><span class="q">'+(x.g?"G":"")+(x.r?"R":"")+'</span></button>';
+    }
+    $("gCal").innerHTML=html;
+  }
+  function panel(){
+    var p=sel.split("-"),x=day(sel);
+    $("gTitle").textContent=(+p[2])+" "+MN[+p[1]-1]+" ki workout";
+    $("gGymB").setAttribute("aria-pressed",String(x.g===1));
+    $("gRunB").setAttribute("aria-pressed",String(x.r===1));
+    $("gNum").textContent=fmt(x.km);
+  }
+  function all(){stats();cal();panel();}
+  function put(x){g[sel]=x;save();all();}
+
+  $("gCal").addEventListener("click",function(e){var b=e.target.closest(".c");if(!b||!b.dataset.k)return;sel=b.dataset.k;all();});
+  $("gGymB").onclick=function(){var x=day(sel);x.g=x.g?0:1;put(x);};
+  $("gRunB").onclick=function(){var x=day(sel);if(x.r){x.r=0;x.km=0;}else x.r=1;put(x);};
+  $("gInc").onclick=function(){var x=day(sel);x.km=Math.round((x.km+0.5)*10)/10;x.r=1;put(x);};
+  $("gDec").onclick=function(){var x=day(sel);if(x.km>0){x.km=Math.max(0,Math.round((x.km-0.5)*10)/10);put(x);}};
+  $("gPrev").onclick=function(){vm--;if(vm<0){vm=11;vy--;}all();};
+  $("gNext").onclick=function(){vm++;if(vm>11){vm=0;vy++;}all();};
+  all();
+})();
+(function(){
+  var SK="junk:v1",sm={};
+  try{var r=localStorage.getItem(SK);if(r){var o=JSON.parse(r);if(o&&typeof o==="object")sm=o;}}catch(e){sm={};}
+  function save(){try{localStorage.setItem(SK,JSON.stringify(sm));}catch(e){}}
+  var MN=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  function pad(n){return n<10?"0"+n:""+n}
+  function key(y,m,d){return y+"-"+pad(m+1)+"-"+pad(d)}
+  function st(k){var v=sm[k];return v==="c"||v==="s"?v:""}
+  function $(i){return document.getElementById(i)}
+  var now=new Date(),ty=now.getFullYear(),tm=now.getMonth(),td=now.getDate();
+  var vy=ty,vm=tm,sel=key(ty,tm,td);
+
+  function best(){
+    var ks=Object.keys(sm).filter(function(k){return sm[k]==="c"&&/^\d{4}-\d{2}-\d{2}$/.test(k)}).sort(),b=0,run=0,prev=null;
+    ks.forEach(function(k){
+      var p=k.split("-"),t=new Date(+p[0],+p[1]-1,+p[2],12).getTime();
+      run=(prev!==null&&Math.round((t-prev)/864e5)===1)?run+1:1;
+      if(run>b)b=run;prev=t;
+    });
+    return b;
+  }
+  function stats(){
+    var dim=new Date(vy,vm+1,0).getDate(),c=0;
+    for(var d=1;d<=dim;d++)if(st(key(vy,vm,d))==="c")c++;
+    $("jClean").textContent=c+"/"+dim;
+    var run=0,dt=new Date(ty,tm,td),tk=key(ty,tm,td);
+    if(st(tk)!=="s"){
+      if(st(tk)!=="c")dt.setDate(dt.getDate()-1);
+      while(st(key(dt.getFullYear(),dt.getMonth(),dt.getDate()))==="c"){run++;dt.setDate(dt.getDate()-1);if(run>5000)break;}
+    }
+    $("jRun").textContent=run;
+    $("jBest").textContent=best();
+  }
+  function cal(){
+    $("jMT").textContent=MN[vm]+" "+vy;
+    var first=new Date(vy,vm,1).getDay(),dim=new Date(vy,vm+1,0).getDate(),html="";
+    for(var i=0;i<first;i++)html+='<button class="c e" tabindex="-1" aria-hidden="true"></button>';
+    for(var d=1;d<=dim;d++){
+      var k=key(vy,vm,d),s=st(k),cl="c";
+      if(s==="c")cl+=" full";if(s==="s")cl+=" bad";
+      if(vy===ty&&vm===tm&&d===td)cl+=" today";if(k===sel)cl+=" sel";
+      html+='<button class="'+cl+'" data-k="'+k+'" aria-label="'+d+" "+MN[vm]+'"><span class="n">'+d+'</span><span class="q">'+(s==="c"?"✓":(s==="s"?"✗":""))+'</span></button>';
+    }
+    $("jCal").innerHTML=html;
+  }
+  function panel(){
+    var p=sel.split("-");
+    $("jTitle").textContent=(+p[2])+" "+MN[+p[1]-1];
+    $("jOk").setAttribute("aria-pressed",String(st(sel)==="c"));
+    $("jBad").setAttribute("aria-pressed",String(st(sel)==="s"));
+  }
+  function all(){stats();cal();panel();}
+  function set(v){if(st(sel)===v)delete sm[sel];else sm[sel]=v;save();all();}
+
+  $("jCal").addEventListener("click",function(e){var b=e.target.closest(".c");if(!b||!b.dataset.k)return;sel=b.dataset.k;all();});
+  $("jOk").onclick=function(){set("c")};
+  $("jBad").onclick=function(){set("s")};
+  $("jPrev").onclick=function(){vm--;if(vm<0){vm=11;vy--;}all();};
+  $("jNext").onclick=function(){vm++;if(vm>11){vm=0;vy++;}all();};
+  all();
+})();
+(function(){
+  var SK="allahnafs:v1",sm={};
+  try{var r=localStorage.getItem(SK);if(r){var o=JSON.parse(r);if(o&&typeof o==="object")sm=o;}}catch(e){sm={};}
+  function save(){try{localStorage.setItem(SK,JSON.stringify(sm));}catch(e){}}
+  var MN=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  function pad(n){return n<10?"0"+n:""+n}
+  function key(y,m,d){return y+"-"+pad(m+1)+"-"+pad(d)}
+  function st(k){var v=sm[k];return v==="c"||v==="s"?v:""}
+  function $(i){return document.getElementById(i)}
+  var now=new Date(),ty=now.getFullYear(),tm=now.getMonth(),td=now.getDate();
+  var vy=ty,vm=tm,sel=key(ty,tm,td);
+
+  function best(){
+    var ks=Object.keys(sm).filter(function(k){return sm[k]==="c"&&/^\d{4}-\d{2}-\d{2}$/.test(k)}).sort(),b=0,run=0,prev=null;
+    ks.forEach(function(k){
+      var p=k.split("-"),t=new Date(+p[0],+p[1]-1,+p[2],12).getTime();
+      run=(prev!==null&&Math.round((t-prev)/864e5)===1)?run+1:1;
+      if(run>b)b=run;prev=t;
+    });
+    return b;
+  }
+  function stats(){
+    var dim=new Date(vy,vm+1,0).getDate(),c=0;
+    for(var d=1;d<=dim;d++)if(st(key(vy,vm,d))==="c")c++;
+    $("kClean").textContent=c+"/"+dim;
+    var run=0,dt=new Date(ty,tm,td),tk=key(ty,tm,td);
+    if(st(tk)!=="s"){
+      if(st(tk)!=="c")dt.setDate(dt.getDate()-1);
+      while(st(key(dt.getFullYear(),dt.getMonth(),dt.getDate()))==="c"){run++;dt.setDate(dt.getDate()-1);if(run>5000)break;}
+    }
+    $("kRun").textContent=run;
+    $("kBest").textContent=best();
+  }
+  function cal(){
+    $("kMT").textContent=MN[vm]+" "+vy;
+    var first=new Date(vy,vm,1).getDay(),dim=new Date(vy,vm+1,0).getDate(),html="";
+    for(var i=0;i<first;i++)html+='<button class="c e" tabindex="-1" aria-hidden="true"></button>';
+    for(var d=1;d<=dim;d++){
+      var k=key(vy,vm,d),s=st(k),cl="c";
+      if(s==="c")cl+=" full";if(s==="s")cl+=" bad";
+      if(vy===ty&&vm===tm&&d===td)cl+=" today";if(k===sel)cl+=" sel";
+      html+='<button class="'+cl+'" data-k="'+k+'" aria-label="'+d+" "+MN[vm]+'"><span class="n">'+d+'</span><span class="q">'+(s==="c"?"✓":(s==="s"?"✗":""))+'</span></button>';
+    }
+    $("kCal").innerHTML=html;
+  }
+  function panel(){
+    var p=sel.split("-");
+    $("kTitle").textContent=(+p[2])+" "+MN[+p[1]-1];
+    $("kOk").setAttribute("aria-pressed",String(st(sel)==="c"));
+    $("kBad").setAttribute("aria-pressed",String(st(sel)==="s"));
+  }
+  function all(){stats();cal();panel();}
+  function set(v){if(st(sel)===v)delete sm[sel];else sm[sel]=v;save();all();}
+
+  $("kCal").addEventListener("click",function(e){var b=e.target.closest(".c");if(!b||!b.dataset.k)return;sel=b.dataset.k;all();});
+  $("kOk").onclick=function(){set("c")};
+  $("kBad").onclick=function(){set("s")};
+  $("kPrev").onclick=function(){vm--;if(vm<0){vm=11;vy--;}all();};
+  $("kNext").onclick=function(){vm++;if(vm>11){vm=0;vy++;}all();};
+  all();
+})();
+(function(){
+  var SK="stayhard:v1",sm={};
+  try{var r=localStorage.getItem(SK);if(r){var o=JSON.parse(r);if(o&&typeof o==="object")sm=o;}}catch(e){sm={};}
+  function save(){try{localStorage.setItem(SK,JSON.stringify(sm));}catch(e){}}
+  var MN=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  function pad(n){return n<10?"0"+n:""+n}
+  function key(y,m,d){return y+"-"+pad(m+1)+"-"+pad(d)}
+  function st(k){var v=sm[k];return v==="c"||v==="s"?v:""}
+  function $(i){return document.getElementById(i)}
+  var now=new Date(),ty=now.getFullYear(),tm=now.getMonth(),td=now.getDate();
+  var vy=ty,vm=tm,sel=key(ty,tm,td);
+
+  function best(){
+    var ks=Object.keys(sm).filter(function(k){return sm[k]==="c"&&/^\d{4}-\d{2}-\d{2}$/.test(k)}).sort(),b=0,run=0,prev=null;
+    ks.forEach(function(k){
+      var p=k.split("-"),t=new Date(+p[0],+p[1]-1,+p[2],12).getTime();
+      run=(prev!==null&&Math.round((t-prev)/864e5)===1)?run+1:1;
+      if(run>b)b=run;prev=t;
+    });
+    return b;
+  }
+  function stats(){
+    var dim=new Date(vy,vm+1,0).getDate(),c=0;
+    for(var d=1;d<=dim;d++)if(st(key(vy,vm,d))==="c")c++;
+    $("hClean").textContent=c+"/"+dim;
+    var run=0,dt=new Date(ty,tm,td),tk=key(ty,tm,td);
+    if(st(tk)!=="s"){
+      if(st(tk)!=="c")dt.setDate(dt.getDate()-1);
+      while(st(key(dt.getFullYear(),dt.getMonth(),dt.getDate()))==="c"){run++;dt.setDate(dt.getDate()-1);if(run>5000)break;}
+    }
+    $("hRun").textContent=run;
+    $("hBest").textContent=best();
+  }
+  function cal(){
+    $("hMT").textContent=MN[vm]+" "+vy;
+    var first=new Date(vy,vm,1).getDay(),dim=new Date(vy,vm+1,0).getDate(),html="";
+    for(var i=0;i<first;i++)html+='<button class="c e" tabindex="-1" aria-hidden="true"></button>';
+    for(var d=1;d<=dim;d++){
+      var k=key(vy,vm,d),s=st(k),cl="c";
+      if(s==="c")cl+=" full";if(s==="s")cl+=" bad";
+      if(vy===ty&&vm===tm&&d===td)cl+=" today";if(k===sel)cl+=" sel";
+      html+='<button class="'+cl+'" data-k="'+k+'" aria-label="'+d+" "+MN[vm]+'"><span class="n">'+d+'</span><span class="q">'+(s==="c"?"✓":(s==="s"?"✗":""))+'</span></button>';
+    }
+    $("hCal").innerHTML=html;
+  }
+  function panel(){
+    var p=sel.split("-");
+    $("hTitle").textContent=(+p[2])+" "+MN[+p[1]-1];
+    $("hOk").setAttribute("aria-pressed",String(st(sel)==="c"));
+    $("hBad").setAttribute("aria-pressed",String(st(sel)==="s"));
+  }
+  function all(){stats();cal();panel();}
+  function set(v){if(st(sel)===v)delete sm[sel];else sm[sel]=v;save();all();}
+
+  $("hCal").addEventListener("click",function(e){var b=e.target.closest(".c");if(!b||!b.dataset.k)return;sel=b.dataset.k;all();});
+  $("hOk").onclick=function(){set("c")};
+  $("hBad").onclick=function(){set("s")};
+  $("hPrev").onclick=function(){vm--;if(vm<0){vm=11;vy--;}all();};
+  $("hNext").onclick=function(){vm++;if(vm>11){vm=0;vy++;}all();};
+  all();
+})();
+
+(function(){
+  var B=[
+    ["Unka nara","Stay Hard."],
+    ["Unka mashhoor sawal","Who is going to carry the boats?"],
+    ["Thakan ka sach","Thak jao to ruko mat. Jab kaam poora ho jaye, tab ruko."],
+    ["40% rule","Jab dimagh kahe bas, tab tum sirf 40% par hote ho. Andar 60% taqat abhi baaki hai."],
+    ["Accountability mirror","Roz sheeshe ke saamne khade ho kar apne aap se sach bolo."],
+    ["Cookie jar","Apni purani jeetein yaad rakho. Mushkil waqt mein wahin se taqat lo."],
+    ["Dimagh ko sakht banao","Roz wo kaam karo jo dil nahi chahta. Isi se dimagh sakht hota hai."],
+    ["Aaram ka nuksan","Bahut aaram ki zindagi mein tumhari asli salahiyat kabhi saamne nahi aati."],
+    ["Khud uthna padega","Koi tumhe bachane nahi aayega. Uthna tumhe khud hai."],
+    ["Dard ka sabaq","Dard se bhaago mat. Dard hi sabse bada ustaad hai."]
+  ];
+  var DK="goggins:v1",custom=[],off=0;
+  try{var r=localStorage.getItem(DK);if(r){var o=JSON.parse(r);if(Array.isArray(o))custom=o.filter(function(x){return typeof x==="string"&&x});}}catch(e){}
+  function save(){try{localStorage.setItem(DK,JSON.stringify(custom));}catch(e){}}
+  function $(i){return document.getElementById(i)}
+  function list(){var a=B.map(function(x){return {tag:x[0],t:x[1]}});custom.forEach(function(c,i){a.push({tag:"Meri line",t:c,ci:i})});return a}
+  function today(){var n=new Date();return Math.floor(new Date(n.getFullYear(),n.getMonth(),n.getDate(),12).getTime()/864e5)}
+  function render(){
+    var a=list(),q=a[(today()+off)%a.length];
+    $("dTag").textContent=q.tag;$("dQuote").textContent=q.t;
+    var el=$("dList");el.innerHTML="";
+    a.forEach(function(x){
+      var d=document.createElement("div");d.className="qi";
+      var s=document.createElement("small");s.textContent=x.tag;
+      var t=document.createElement("div");t.textContent=x.t;
+      d.appendChild(s);d.appendChild(t);
+      if(x.ci!==undefined){var b=document.createElement("button");b.className="act danger";b.type="button";b.textContent="Hatayein";b.dataset.ci=x.ci;d.appendChild(b);}
+      el.appendChild(d);
+    });
+  }
+  $("dNext").onclick=function(){off++;render();};
+  $("dAdd").onclick=function(){var v=$("dIn").value.trim();if(!v)return;custom.push(v.slice(0,500));save();$("dIn").value="";render();};
+  $("dList").addEventListener("click",function(e){var b=e.target.closest("button");if(!b||b.dataset.ci===undefined)return;custom.splice(+b.dataset.ci,1);save();render();});
+  render();
+})();
+
+(function(){
+  var CK="calories:v1",c={days:{},goal:0};
+  try{var r=localStorage.getItem(CK);if(r){var o=JSON.parse(r);if(o&&typeof o==="object"){
+    if(o.days&&typeof o.days==="object")c.days=o.days;c.goal=Math.max(0,Math.min(20000,Math.round(+o.goal||0)));}}}catch(e){}
+  function save(){try{localStorage.setItem(CK,JSON.stringify(c));}catch(e){}}
+  var MN=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  function pad(n){return n<10?"0"+n:""+n}
+  function key(y,m,d){return y+"-"+pad(m+1)+"-"+pad(d)}
+  function $(i){return document.getElementById(i)}
+  function ents(k){var a=c.days[k];if(!Array.isArray(a))return [];return a.filter(function(e){return e&&typeof e==="object"&&+e.c>0}).map(function(e){return {n:String(e.n||"").slice(0,60),c:Math.round(+e.c)}})}
+  function tot(k){return ents(k).reduce(function(s,e){return s+e.c},0)}
+  var now=new Date(),ty=now.getFullYear(),tm=now.getMonth(),td=now.getDate();
+  var vy=ty,vm=tm,sel=key(ty,tm,td);
+
+  function stats(){
+    var dim=new Date(vy,vm+1,0).getDate(),sum=0,n=0;
+    for(var d=1;d<=dim;d++){var t=tot(key(vy,vm,d));if(t>0){sum+=t;n++;}}
+    $("ccDay").textContent=tot(sel);
+    $("ccAvg").textContent=n?Math.round(sum/n):0;
+    $("ccDays").textContent=n;
+  }
+  function cal(){
+    $("ccMT").textContent=MN[vm]+" "+vy;
+    var first=new Date(vy,vm,1).getDay(),dim=new Date(vy,vm+1,0).getDate(),html="";
+    for(var i=0;i<first;i++)html+='<button class="c e" tabindex="-1" aria-hidden="true"></button>';
+    for(var d=1;d<=dim;d++){
+      var k=key(vy,vm,d),t=tot(k),cl="c";
+      if(t>0)cl+=" full";if(vy===ty&&vm===tm&&d===td)cl+=" today";if(k===sel)cl+=" sel";
+      html+='<button class="'+cl+'" data-k="'+k+'" aria-label="'+d+" "+MN[vm]+(t?", "+t+" kcal":"")+'"><span class="n">'+d+'</span><span class="q">'+(t||"")+'</span></button>';
+    }
+    $("ccCal").innerHTML=html;
+  }
+  function panel(){
+    var p=sel.split("-"),t=tot(sel);
+    $("ccTitle").textContent=(+p[2])+" "+MN[+p[1]-1]+" ki calories";
+    $("ccSum").textContent=t;
+    var g=c.goal,note="";
+    if(g>0)note=t<=g?"Goal "+g+" kcal  •  baaki "+(g-t):"Goal "+g+" kcal  •  "+(t-g)+" zyada";
+    $("ccGoalNote").textContent=note;
+    var el=$("ccList");el.innerHTML="";
+    ents(sel).forEach(function(e,i){
+      var d=document.createElement("div");d.className="qi";
+      var s=document.createElement("small");s.textContent=e.c+" kcal";
+      var t2=document.createElement("div");t2.textContent=e.n||"Khana";
+      var b=document.createElement("button");b.className="act danger";b.type="button";b.textContent="Hatayein";b.dataset.i=i;
+      d.appendChild(s);d.appendChild(t2);d.appendChild(b);el.appendChild(d);
+    });
+  }
+  function all(){stats();cal();panel();}
+  function add(){
+    var v=Math.round(+$("ccKcal").value);
+    if(!(v>0)||v>10000){$("ccKcal").focus();return;}
+    var a=ents(sel);a.push({n:$("ccName").value.trim().slice(0,60),c:v});
+    c.days[sel]=a;save();$("ccName").value="";$("ccKcal").value="";all();
+  }
+  $("ccCal").addEventListener("click",function(e){var b=e.target.closest(".c");if(!b||!b.dataset.k)return;sel=b.dataset.k;all();});
+  $("ccAdd").onclick=add;
+  $("ccKcal").addEventListener("keydown",function(e){if(e.key==="Enter")add();});
+  $("ccList").addEventListener("click",function(e){
+    var b=e.target.closest("button");if(!b)return;
+    var a=ents(sel);a.splice(+b.dataset.i,1);if(a.length)c.days[sel]=a;else delete c.days[sel];save();all();
+  });
+  $("ccGoalSave").onclick=function(){var v=Math.round(+$("ccGoal").value);c.goal=(v>0&&v<=20000)?v:0;save();if(!c.goal)$("ccGoal").value="";all();};
+  $("ccPrev").onclick=function(){vm--;if(vm<0){vm=11;vy--;}all();};
+  $("ccNext").onclick=function(){vm++;if(vm>11){vm=0;vy++;}all();};
+  window.__calAdd=function(n,v){v=Math.round(+v);if(!(v>0)||v>10000)return false;var a=ents(sel);a.push({n:String(n||"").trim().slice(0,60),c:v});c.days[sel]=a;save();all();return true;};
+  if(c.goal)$("ccGoal").value=c.goal;
+  all();
+})();
+
+(function(){
+  var PK="photo-provider:v1",KEYS={gemini:"gemini-key:v1",claude:"claude-key:v1"},MK="gemini-model:v1",DEFM="gemini-2.5-flash",stream=null;
+  function $(i){return document.getElementById(i)}
+  function load(k){try{return localStorage.getItem(k)||""}catch(e){return ""}}
+  function store(k,v){try{if(v)localStorage.setItem(k,v);else localStorage.removeItem(k);return true}catch(e){return false}}
+  function prov(){return load(PK)==="claude"?"claude":"gemini"}
+  function getKey(){return load(KEYS[prov()])}
+  function model(){return load(MK)||DEFM}
+  function status(t){$("pStatus").textContent=t||""}
+  var PROMPT='Look at the food in this photo. Estimate calories (kcal) for each item based on the portion visible. Reply with ONLY JSON, nothing else: {"items":[{"name":"short name","kcal":number}],"total":number}. Keep names short. If there is no food in the photo, return {"items":[],"total":0}.';
+
+  function sync(){
+    var p=prov();$("pProv").value=p;
+    $("pModelRow").style.display=p==="gemini"?"block":"none";$("pModel").value=model();
+    $("pKeyHelp").textContent=p==="gemini"
+      ?"Free key aistudio.google.com se banti hai (Google account chahiye). Free tier ki rozana limit hoti hai, aur Google free tier ka data apni service behtar karne mein use kar sakta hai."
+      :"Key console.anthropic.com se banti hai. Ye paid hai (credits chahiye). Claude ke subscription se alag hai.";
+    $("ccKeyMsg").textContent=getKey()?"Key save hai.":"";
+  }
+  function stopCam(){
+    if(stream){stream.getTracks().forEach(function(t){t.stop()});stream=null;}
+    $("pVideo").style.display="none";$("pSnap").style.display="none";
+  }
+  function showResult(o){
+    var items=(o&&Array.isArray(o.items))?o.items.filter(function(x){return x&&+x.kcal>0}):[];
+    var total=Math.round(+(o&&o.total)||items.reduce(function(s,x){return s+(+x.kcal)},0));
+    if(!items.length||!(total>0)){status("Is photo mein khana nahi dikha. Doosri photo try karein.");$("pResult").style.display="none";return;}
+    var box=$("pItems");box.innerHTML="";
+    items.forEach(function(x){
+      var d=document.createElement("div");d.className="qi";
+      var s=document.createElement("small");s.textContent=Math.round(+x.kcal)+" kcal";
+      var t=document.createElement("div");t.textContent=String(x.name||"Khana").slice(0,60);
+      d.appendChild(s);d.appendChild(t);box.appendChild(d);
+    });
+    $("pKcal").value=total;
+    $("pResult").dataset.name=items.map(function(x){return String(x.name||"").trim()}).filter(Boolean).join(", ").slice(0,56);
+    $("pResult").style.display="block";
+    status("Andaza taiyar hai. Zaroorat ho to total badal lein.");
+  }
+  function parseText(txt){
+    var a=txt.indexOf("{"),b=txt.lastIndexOf("}");
+    if(a<0||b<a){status("AI ka jawab samajh nahi aaya. Dobara try karein.");return;}
+    var o;try{o=JSON.parse(txt.slice(a,b+1));}catch(e){status("AI ka jawab samajh nahi aaya. Dobara try karein.");return;}
+    showResult(o);
+  }
+  function request(p,key,b64){
+    if(p==="claude")return fetch("https://api.anthropic.com/v1/messages",{
+      method:"POST",
+      headers:{"content-type":"application/json","x-api-key":key,"anthropic-version":"2023-06-01","anthropic-dangerous-direct-browser-access":"true"},
+      body:JSON.stringify({model:"claude-haiku-5-5",max_tokens:600,messages:[{role:"user",content:[{type:"image",source:{type:"base64",media_type:"image/jpeg",data:b64}},{type:"text",text:PROMPT}]}]})
+    });
+    return fetch("https://generativelanguage.googleapis.com/v1beta/models/"+encodeURIComponent(model())+":generateContent",{
+      method:"POST",
+      headers:{"content-type":"application/json","x-goog-api-key":key},
+      body:JSON.stringify({contents:[{parts:[{inline_data:{mime_type:"image/jpeg",data:b64}},{text:PROMPT}]}],generationConfig:{responseMimeType:"application/json"}})
+    });
+  }
+  function analyse(b64){
+    var p=prov(),key=getKey();
+    $("pResult").style.display="none";
+    if(!key){status('Pehle neeche "Photo AI ki setting" mein key save karein.');return Promise.resolve();}
+    status("AI dekh raha hai...");
+    return request(p,key,b64).then(function(r){return r.json().then(function(j){return {ok:r.ok,status:r.status,j:j}})})
+    .then(function(x){
+      if(!x.ok){
+        var m=(x.j&&x.j.error&&x.j.error.message)||"";
+        if(x.status===401||(x.status===400&&/api key/i.test(m)))status("API key galat hai ya chali nahi.");
+        else if(x.status===429)status("Free limit poori ho gayi. Thodi der baad ya kal dobara try karein.");
+        else if(x.status===404)status("Model nahi mila. Setting mein model ka naam badal kar dekhein.");
+        else status("AI se jawab nahi aaya"+(m?": "+m.slice(0,120):"."));
+        return;
+      }
+      var txt=p==="claude"
+        ?(x.j.content||[]).map(function(b){return b.type==="text"?b.text:""}).join("")
+        :((((x.j.candidates||[])[0]||{}).content||{}).parts||[]).map(function(q){return q.text||""}).join("");
+      parseText(txt);
+    }).catch(function(){status("Internet ya connection check karein, phir dobara try karein.");});
+  }
+  window.__calPhoto=analyse;
+
+  function fromCanvas(src,w,h){
+    var M=1024,s=Math.min(1,M/Math.max(w,h)),cw=Math.round(w*s),ch=Math.round(h*s);
+    var c=document.createElement("canvas");c.width=cw;c.height=ch;
+    c.getContext("2d").drawImage(src,0,0,cw,ch);
+    var url=c.toDataURL("image/jpeg",0.8);
+    $("pImg").src=url;$("pImg").style.display="block";
+    return url.split(",")[1];
+  }
+  $("pCam").onclick=function(){
+    status("");$("pResult").style.display="none";
+    if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){status("Is device par camera nahi khul sakta. Gallery se photo chunein.");return;}
+    navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:"environment"}},audio:false}).then(function(s){
+      stopCam();stream=s;var v=$("pVideo");v.srcObject=s;v.style.display="block";$("pSnap").style.display="block";$("pImg").style.display="none";
+      var pl=v.play();if(pl&&pl.catch)pl.catch(function(){});
+    }).catch(function(){status("Camera nahi khul saka. Camera ki permission allow karein, ya Gallery se photo chunein.");});
+  };
+  $("pSnap").onclick=function(){
+    var v=$("pVideo");if(!v.videoWidth){status("Camera abhi taiyar nahi hai, ek second ruk kar dobara dabayein.");return;}
+    var b64=fromCanvas(v,v.videoWidth,v.videoHeight);stopCam();analyse(b64);
+  };
+  $("pFile").addEventListener("change",function(){
+    var f=this.files&&this.files[0];if(!f)return;
+    stopCam();var url=URL.createObjectURL(f),im=new Image();
+    im.onload=function(){var b64=fromCanvas(im,im.naturalWidth,im.naturalHeight);URL.revokeObjectURL(url);analyse(b64);};
+    im.onerror=function(){status("Ye photo khul nahi saki. Doosri try karein.");};
+    im.src=url;this.value="";
+  });
+  $("pAdd").onclick=function(){
+    var v=Math.round(+$("pKcal").value);
+    if(window.__calAdd&&window.__calAdd($("pResult").dataset.name||"Photo se",v)){
+      $("pResult").style.display="none";$("pImg").style.display="none";status("Calories add ho gayi.");
+    }else status("Calories 1 se 10000 ke beech likhein.");
+  };
+  $("pProv").onchange=function(){store(PK,this.value);sync();};
+  $("ccKeySave").onclick=function(){
+    var v=$("ccKey").value.trim(),m=$("pModel").value.trim();
+    if(prov()==="gemini")store(MK,(m&&m!==DEFM)?m:"");
+    var ok=store(KEYS[prov()],v);
+    $("ccKey").value="";sync();
+    if(!ok)$("ccKeyMsg").textContent="Save nahi ho saki.";else if(v)$("ccKeyMsg").textContent="Key save ho gayi.";else if(!getKey())$("ccKeyMsg").textContent="Key hata di.";
+  };
+  document.querySelectorAll(".tab").forEach(function(t){t.addEventListener("click",stopCam)});
+  sync();
+})();
+(function(){
+  var F=[
+    ["Roti (1)",100],["Paratha sada (1)",260],["Aloo paratha (1)",300],["Naan (1)",260],["Bread slice (1)",70],
+    ["Chawal ubla (1 cup)",205],["Biryani (1 plate)",450],["Pulao (1 plate)",350],["Khichdi (1 plate)",300],["Daal chawal (1 plate)",400],
+    ["Daal (1 katori)",150],["Sabzi (1 katori)",100],["Aloo gobi (1 katori)",120],["Chicken salan (1 katori)",250],["Qeema (1 katori)",280],["Gosht salan (1 katori)",300],
+    ["Anda ubla (1)",78],["Anda fry (1)",95],["Omelette (2 anday)",190],
+    ["Doodh poora (1 glass)",150],["Chai doodh chini (1 cup)",70],["Chai bina chini (1 cup)",35],["Dahi (1 katori)",100],["Lassi meethi (1 glass)",200],["Lassi namkeen (1 glass)",110],
+    ["Kela (1)",105],["Seb (1)",95],["Aam (1)",200],["Santra (1)",62],["Angoor (1 katori)",70],["Khajoor (1)",23],["Badam (10)",70],["Moongphali (1 mutthi)",170],
+    ["Samosa (1)",260],["Pakora (4 pcs)",200],["Chana chaat (1 plate)",250],["French fries (1 medium)",365],["Burger (1)",500],["Pizza slice (1)",285],["Shawarma (1)",450],
+    ["Biscuit (1)",50],["Chocolate bar (45 g)",235],["Cold drink (1 can)",140],["Juice (1 glass)",110],["Ice cream (1 scoop)",140],
+    ["Gulab jamun (1)",150],["Kheer (1 katori)",230],["Jalebi (1)",150],
+    ["Cheeni (1 chammach)",16],["Ghee (1 chammach)",45],["Makhan (1 chammach)",36],["Tel (1 chammach)",40],["Oats/daliya (1 katori)",150]
+  ];
+  function $(i){return document.getElementById(i)}
+  var qty=1;
+  function fq(q){return String(Math.round(q*10)/10)}
+  function drawList(){
+    var q=$("fSearch").value.trim().toLowerCase(),h="";
+    F.forEach(function(f,i){
+      if(q&&f[0].toLowerCase().indexOf(q)<0)return;
+      h+='<div class="qi frow"><div><b>'+f[0]+'</b><small>'+f[1]+' kcal</small></div><button class="act main" type="button" data-i="'+i+'">Add</button></div>';
+    });
+    $("fList").innerHTML=h||'<div class="lbl" style="text-align:left">Kuch nahi mila. Doosra naam try karein.</div>';
+  }
+  $("fSearch").addEventListener("input",drawList);
+  $("fQu").onclick=function(){qty=Math.min(20,Math.round((qty+0.5)*10)/10);$("fQ").textContent=fq(qty);};
+  $("fQd").onclick=function(){qty=Math.max(0.5,Math.round((qty-0.5)*10)/10);$("fQ").textContent=fq(qty);};
+  $("fList").addEventListener("click",function(e){
+    var b=e.target.closest("button");if(!b)return;
+    var f=F[+b.dataset.i],kc=Math.round(f[1]*qty),nm=f[0]+(qty!==1?" x"+fq(qty):"");
+    var ok=window.__calAdd&&window.__calAdd(nm,kc);
+    $("fMsg").textContent=ok?nm+": "+kc+" kcal add ho gayi.":"Add nahi ho saki.";
+    if(ok){qty=1;$("fQ").textContent="1";}
+  });
+  drawList();
+
+  // ---- Open Food Facts (free, no key) ----
+  var found=[];
+  function om(t){$("oMsg").textContent=t||""}
+  function drawFound(){
+    var box=$("oList");box.innerHTML="";
+    found.forEach(function(p,i){
+      var d=document.createElement("div");d.className="qi frow";
+      var l=document.createElement("div"),b=document.createElement("b"),s=document.createElement("small");
+      b.textContent=p.n;s.textContent=p.k+" kcal / 100 g";l.appendChild(b);l.appendChild(s);
+      var bt=document.createElement("button");bt.className="act main";bt.type="button";bt.textContent="Add";bt.dataset.i=i;
+      d.appendChild(l);d.appendChild(bt);box.appendChild(d);
+    });
+  }
+  $("oGo").onclick=function(){
+    var q=$("oSearch").value.trim();if(!q)return;
+    om("Dhoond raha hoon...");found=[];drawFound();
+    fetch("https://world.openfoodfacts.org/cgi/search.pl?search_simple=1&action=process&json=1&page_size=12&fields=product_name,brands,nutriments&search_terms="+encodeURIComponent(q))
+    .then(function(r){return r.json()}).then(function(j){
+      found=(j.products||[]).map(function(p){
+        var br=p.brands?" ("+String(p.brands).split(",")[0].trim()+")":"";
+        return {n:(String(p.product_name||"").trim()+br).slice(0,50),k:Math.round(+((p.nutriments||{})["energy-kcal_100g"])||0)};
+      }).filter(function(p){return p.n&&p.k>0}).slice(0,8);
+      drawFound();om(found.length?"Kitne gram khaye wo upar likhein, phir Add dabayein.":"Kuch nahi mila. Doosra naam try karein.");
+    }).catch(function(){om("Internet check karein, phir dobara try karein.");});
+  };
+  $("oSearch").addEventListener("keydown",function(e){if(e.key==="Enter")$("oGo").click();});
+  $("oList").addEventListener("click",function(e){
+    var b=e.target.closest("button");if(!b)return;
+    var p=found[+b.dataset.i],g=Math.round(+$("oGrams").value);
+    if(!p||!(g>0)||g>5000){om("Gram 1 se 5000 ke beech likhein.");return;}
+    var kc=Math.round(p.k*g/100),ok=window.__calAdd&&window.__calAdd(p.n.slice(0,40)+" "+g+"g",kc);
+    om(ok?p.n+" "+g+" g: "+kc+" kcal add ho gayi.":"Add nahi ho saki.");
+  });
+})();
+
+(function(){
+  var BK="bahane:v1",b={};
+  try{var r=localStorage.getItem(BK);if(r){var o=JSON.parse(r);if(o&&typeof o==="object")b=o;}}catch(e){b={};}
+  function save(){try{localStorage.setItem(BK,JSON.stringify(b));}catch(e){}}
+  var MN=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  function pad(n){return n<10?"0"+n:""+n}
+  function key(y,m,d){return y+"-"+pad(m+1)+"-"+pad(d)}
+  function $(i){return document.getElementById(i)}
+  function day(k){var x=b[k];if(!x||typeof x!=="object")return {g:0,a:0};var g=Math.max(0,Math.min(999,Math.round(+x.g||0))),a=Math.max(0,Math.min(g,Math.round(+x.a||0)));return {g:g,a:a}}
+  var now=new Date(),ty=now.getFullYear(),tm=now.getMonth(),td=now.getDate();
+  var vy=ty,vm=tm,sel=key(ty,tm,td);
+
+  function stats(){
+    var dim=new Date(vy,vm+1,0).getDate(),g=0,a=0;
+    for(var d=1;d<=dim;d++){var x=day(key(vy,vm,d));g+=x.g;a+=x.a;}
+    $("bhSumG").textContent=g;$("bhSumA").textContent=a;
+    $("bhWin").textContent=g?Math.round((g-a)/g*100)+"%":"0%";
+  }
+  function cal(){
+    $("bhMT").textContent=MN[vm]+" "+vy;
+    var first=new Date(vy,vm,1).getDay(),dim=new Date(vy,vm+1,0).getDate(),html="";
+    for(var i=0;i<first;i++)html+='<button class="c e" tabindex="-1" aria-hidden="true"></button>';
+    for(var d=1;d<=dim;d++){
+      var k=key(vy,vm,d),x=day(k),cl="c";
+      if(x.g>0)cl+=(x.a===0?" full":" bad");
+      if(vy===ty&&vm===tm&&d===td)cl+=" today";if(k===sel)cl+=" sel";
+      html+='<button class="'+cl+'" data-k="'+k+'" aria-label="'+d+" "+MN[vm]+(x.g?", "+x.g+" bahane, "+x.a+" maane":"")+'"><span class="n">'+d+'</span><span class="q">'+(x.g?(x.g-x.a)+"/"+x.g:"")+'</span></button>';
+    }
+    $("bhCal").innerHTML=html;
+  }
+  function panel(){
+    var p=sel.split("-"),x=day(sel);
+    $("bhTitle").textContent=(+p[2])+" "+MN[+p[1]-1];
+    $("bhGnum").textContent=x.g;$("bhAnum").textContent=x.a;
+    $("bhNote").textContent=x.g?("Nahi maane: "+(x.g-x.a)+" / "+x.g):"Aaj abhi koi bahana nahi likha.";
+  }
+  function all(){stats();cal();panel();}
+  function put(x){if(x.g>0)b[sel]={g:x.g,a:x.a};else delete b[sel];save();all();}
+
+  $("bhCal").addEventListener("click",function(e){var c=e.target.closest(".c");if(!c||!c.dataset.k)return;sel=c.dataset.k;all();});
+  $("bhGinc").onclick=function(){var x=day(sel);if(x.g<999)x.g++;put(x);};
+  $("bhGdec").onclick=function(){var x=day(sel);if(x.g>0){x.g--;if(x.a>x.g)x.a=x.g;put(x);}};
+  $("bhAinc").onclick=function(){var x=day(sel);x.a++;if(x.a>x.g)x.g=Math.min(999,x.a);x.a=Math.min(x.a,x.g);put(x);};
+  $("bhAdec").onclick=function(){var x=day(sel);if(x.a>0){x.a--;put(x);}};
+  $("bhPrev").onclick=function(){vm--;if(vm<0){vm=11;vy--;}all();};
+  $("bhNext").onclick=function(){vm++;if(vm>11){vm=0;vy++;}all();};
+  all();
 })();
 </script>
 </body>
