@@ -15,6 +15,7 @@ jobs:
           mv MainActivity.java app/src/main/java/com/streak1000/app/
           mv index.html app/src/main/assets/
           mv ic_launcher.png app/src/main/res/mipmap-xxxhdpi/
+          mv streak.keystore app/
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
